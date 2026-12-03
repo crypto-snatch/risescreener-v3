@@ -1,1025 +1,255 @@
 {
-  "generatedAt": "2026-12-02T09:33:52.808Z",
-  "totalAccounts": 7351,
-  "scoredAccounts": 7351,
+  "generatedAt": "2026-12-03T12:10:08.491Z",
+  "totalAccounts": 7282,
+  "scoredAccounts": 7282,
   "sampled": false,
-  "accountsWithPositions": 1036,
+  "accountsWithPositions": 923,
   "byOI": [
     {
-      "account": "0xabbc45d1726e3231e6fbad61eb72aef71b035787",
-      "equity": 2376580.150855678,
-      "oi": 6468395.105598423,
-      "uPnl": 168258.2347709555,
-      "volume": 0,
-      "vol30d": 0,
-      "pnl30d": 0,
-      "positionCount": 7,
-      "top": {
-        "symbol": "BTC",
-        "side": "short",
-        "lev": 25,
-        "notional": 2295177.189348182
-      }
-    },
-    {
-      "account": "0x36dc0d99dcaee443cebaa5fb8c11877d157c26df",
-      "equity": -1445.902787084724,
-      "oi": 3118526.1869493676,
-      "uPnl": -1445.902787084724,
-      "volume": 0,
-      "vol30d": 0,
-      "pnl30d": 0,
-      "positionCount": 62,
-      "top": {
-        "symbol": "BTC",
-        "side": "short",
-        "lev": 50,
-        "notional": 302560.33964888536
-      }
-    },
-    {
       "account": "0x123f1c8d9f49bba27083e3b1510bdb0a2cad4919",
-      "equity": 187450.55558645914,
-      "oi": 2675316.62961784,
-      "uPnl": -10160.432241271257,
-      "volume": 0,
-      "vol30d": 0,
-      "pnl30d": 0,
-      "positionCount": 7,
+      "equity": 133948.0191665128,
+      "oi": 2051200.3402241773,
+      "uPnl": -35038.86702340685,
+      "volume": 2040478.5309716002,
+      "vol30d": 4473712.016918592,
+      "pnl30d": 675.3825756719955,
+      "positionCount": 6,
       "top": {
         "symbol": "SPY",
         "side": "short",
         "lev": 25,
-        "notional": 812300.5
+        "notional": 806938
       }
     },
     {
       "account": "0x0077f2a592dd51ef5fcc3a3678c277248264cccd",
-      "equity": 86211.88129892651,
-      "oi": 2552050.0987695297,
-      "uPnl": -17594.84530735682,
+      "equity": 170226.37115148897,
+      "oi": 2016695.10382389,
+      "uPnl": 59173.81446267247,
+      "volume": 378684.7580029,
+      "vol30d": 1076458.0569243003,
+      "pnl30d": 16039.217893049448,
+      "positionCount": 12,
+      "top": {
+        "symbol": "BTC",
+        "side": "short",
+        "lev": 50,
+        "notional": 756112.1592936671
+      }
+    },
+    {
+      "account": "0x05e6ffff89d05b7ed820dfedb665e430252c8132",
+      "equity": 107902.06951641603,
+      "oi": 1585876.5408806584,
+      "uPnl": -50023.215242160484,
+      "volume": 10137.683928199996,
+      "vol30d": 10137.683928199996,
+      "pnl30d": -51.36946715655645,
+      "positionCount": 48,
+      "top": {
+        "symbol": "AMZN",
+        "side": "short",
+        "lev": 20,
+        "notional": 128989.48259407438
+      }
+    },
+    {
+      "account": "0x938a104179a2d23dec249a968ecd5b4f8b857cac",
+      "equity": 3718192.0928242924,
+      "oi": 1237007.4932544122,
+      "uPnl": 4244.376009628487,
+      "volume": 0,
+      "vol30d": 0,
+      "pnl30d": 0,
+      "positionCount": 26,
+      "top": {
+        "symbol": "BTC",
+        "side": "short",
+        "lev": 50,
+        "notional": 770466.6775860062
+      }
+    },
+    {
+      "account": "0x7d1eb7c855bf2692b0d4cc1e49193a3845bc9199",
+      "equity": 52472.495618212844,
+      "oi": 945125.413006,
+      "uPnl": -800.8755290000263,
+      "volume": 0,
+      "vol30d": 0,
+      "pnl30d": 0,
+      "positionCount": 2,
+      "top": {
+        "symbol": "SPY",
+        "side": "short",
+        "lev": 25,
+        "notional": 481980.91300600005
+      }
+    },
+    {
+      "account": "0x668b3cb300b0890102fee88183adfe6ad3de5d8f",
+      "equity": 75163.68399950609,
+      "oi": 783878.0541095,
+      "uPnl": 5091.0821072131075,
+      "volume": 0,
+      "vol30d": 0,
+      "pnl30d": 0,
+      "positionCount": 2,
+      "top": {
+        "symbol": "SPY",
+        "side": "long",
+        "lev": 25,
+        "notional": 433866.72125
+      }
+    },
+    {
+      "account": "0x9950e5c61fe8255163864cf32872dc1e85e76cdc",
+      "equity": -12754.645697688415,
+      "oi": 672925.619505891,
+      "uPnl": -55115.77672149992,
+      "volume": 0,
+      "vol30d": 0,
+      "pnl30d": 0,
+      "positionCount": 5,
+      "top": {
+        "symbol": "BTC",
+        "side": "long",
+        "lev": 50,
+        "notional": 355261.92559642467
+      }
+    },
+    {
+      "account": "0xd29d002b1126077670d716772fc49f3fd44ceecb",
+      "equity": 1309567.1708191126,
+      "oi": 580863.7864526913,
+      "uPnl": 3174.455352502942,
+      "volume": 0,
+      "vol30d": 0,
+      "pnl30d": 0,
+      "positionCount": 36,
+      "top": {
+        "symbol": "XAU",
+        "side": "long",
+        "lev": 50,
+        "notional": 95834.16973699791
+      }
+    },
+    {
+      "account": "0xf75c80c791e161aff4aec2109a3aed6ec8dfecb5",
+      "equity": 33153.296746779175,
+      "oi": 524715.175,
+      "uPnl": 4184.02499999998,
+      "volume": 0,
+      "vol30d": 0,
+      "pnl30d": 0,
+      "positionCount": 2,
+      "top": {
+        "symbol": "QQQ",
+        "side": "long",
+        "lev": 25,
+        "notional": 267962.175
+      }
+    },
+    {
+      "account": "0x640505b150cd27108cea5b60c1c6f178c209199d",
+      "equity": 30028.38838812983,
+      "oi": 473752.56000000006,
+      "uPnl": -4639.754928305942,
+      "volume": 0,
+      "vol30d": 0,
+      "pnl30d": 0,
+      "positionCount": 2,
+      "top": {
+        "symbol": "QQQ",
+        "side": "short",
+        "lev": 20,
+        "notional": 277886.7
+      }
+    },
+    {
+      "account": "0xdc2f79d48495b9bb973ace8abf3bf25832fe7f55",
+      "equity": 21967.40960926284,
+      "oi": 386065.1712328585,
+      "uPnl": -7078.221028141492,
+      "volume": 0,
+      "vol30d": 0,
+      "pnl30d": 0,
+      "positionCount": 8,
+      "top": {
+        "symbol": "SPY",
+        "side": "short",
+        "lev": 20,
+        "notional": 199417.707644
+      }
+    },
+    {
+      "account": "0x27d87140bbe4595f1bd580aca82890fd47ef44fc",
+      "equity": -93.16748480863316,
+      "oi": 374716.6960715614,
+      "uPnl": -18107.862716561474,
+      "volume": 0,
+      "vol30d": 0,
+      "pnl30d": 0,
+      "positionCount": 1,
+      "top": {
+        "symbol": "XAU",
+        "side": "short",
+        "lev": 25,
+        "notional": 374716.6960715614
+      }
+    },
+    {
+      "account": "0x080fc395599cd2322b66f6495c1f06d3f94f347f",
+      "equity": 112765.69887921811,
+      "oi": 360264.1043050698,
+      "uPnl": -3704.585976153103,
+      "volume": 173497.2563571001,
+      "vol30d": 173497.2563571001,
+      "pnl30d": 7815.056029905251,
+      "positionCount": 16,
+      "top": {
+        "symbol": "PUMP",
+        "side": "short",
+        "lev": 10,
+        "notional": 107555.93873639006
+      }
+    },
+    {
+      "account": "0xc6945f6decf927bc91d8127251e345f918ecb8c9",
+      "equity": 94093.94128387631,
+      "oi": 357362.42083255906,
+      "uPnl": 22616.041747904754,
       "volume": 0,
       "vol30d": 0,
       "pnl30d": 0,
       "positionCount": 12,
       "top": {
         "symbol": "BTC",
-        "side": "short",
-        "lev": 50,
-        "notional": 1061302.3633454256
-      }
-    },
-    {
-      "account": "0x05e6ffff89d05b7ed820dfedb665e430252c8132",
-      "equity": 125195.65939087523,
-      "oi": 1558423.6743188158,
-      "uPnl": -40172.68317114509,
-      "volume": 0,
-      "vol30d": 0,
-      "pnl30d": 0,
-      "positionCount": 50,
-      "top": {
-        "symbol": "AMZN",
-        "side": "short",
-        "lev": 20,
-        "notional": 130673.16885999999
-      }
-    },
-    {
-      "account": "0x080fc395599cd2322b66f6495c1f06d3f94f347f",
-      "equity": 124410.78986972044,
-      "oi": 1518866.2084781008,
-      "uPnl": 6088.227393110753,
-      "volume": 0,
-      "vol30d": 0,
-      "pnl30d": 0,
-      "positionCount": 28,
-      "top": {
-        "symbol": "ETH",
-        "side": "short",
-        "lev": 50,
-        "notional": 502859.70236204565
-      }
-    },
-    {
-      "account": "0xb3b60225e0b7806793bc9379209d93979f686b77",
-      "equity": 129068.76524818147,
-      "oi": 1436605.6712016056,
-      "uPnl": 34089.08474596482,
-      "volume": 0,
-      "vol30d": 0,
-      "pnl30d": 0,
-      "positionCount": 6,
-      "top": {
-        "symbol": "BZ",
-        "side": "long",
-        "lev": 20,
-        "notional": 313014.1712832154
-      }
-    },
-    {
-      "account": "0x718afabc6ef6a4497bc8f0eca0bdda4323fa558c",
-      "equity": 53085.03091120126,
-      "oi": 1405661.332856074,
-      "uPnl": -32772.66810577382,
-      "volume": 0,
-      "vol30d": 0,
-      "pnl30d": 0,
-      "positionCount": 6,
-      "top": {
-        "symbol": "BZ",
-        "side": "short",
-        "lev": 20,
-        "notional": 353863.4291115921
-      }
-    },
-    {
-      "account": "0x668b3cb300b0890102fee88183adfe6ad3de5d8f",
-      "equity": 55273.508939920626,
-      "oi": 1379560.547116423,
-      "uPnl": -2396.8872726951304,
-      "volume": 0,
-      "vol30d": 0,
-      "pnl30d": 0,
-      "positionCount": 4,
-      "top": {
-        "symbol": "SPY",
         "side": "long",
         "lev": 25,
-        "notional": 436749.9790625
+        "notional": 67187.63030897289
       }
     },
     {
-      "account": "0x7fd53c0945e8114785523fc54a2253159478a9d8",
-      "equity": 12657.211867734222,
-      "oi": 1285648.6683661467,
-      "uPnl": -54782.01748305024,
-      "volume": 0,
-      "vol30d": 4115533.1237450014,
-      "pnl30d": 54817.168011273876,
-      "positionCount": 4,
-      "top": {
-        "symbol": "SPY",
-        "side": "long",
-        "lev": 25,
-        "notional": 590764
-      }
-    },
-    {
-      "account": "0xb57066e5f90dace64ada2ddb235ab72b946a6bc3",
-      "equity": 2661.7207635217346,
-      "oi": 1127019.2452070022,
-      "uPnl": -54392.85538454256,
-      "volume": 9472.9,
-      "vol30d": 3167564.1436240003,
-      "pnl30d": 41006.71929373997,
-      "positionCount": 4,
-      "top": {
-        "symbol": "SPY",
-        "side": "short",
-        "lev": 25,
-        "notional": 516918.5
-      }
-    },
-    {
-      "account": "0x6c538c89739e7d5e15846fafd338533a4dddca14",
-      "equity": 67943.9286692543,
-      "oi": 762073.115827953,
-      "uPnl": -5296.681032552926,
-      "volume": 1074285.0086904,
-      "vol30d": 1662815.4820054017,
-      "pnl30d": 6442.159911265197,
-      "positionCount": 2,
-      "top": {
-        "symbol": "ETH",
-        "side": "short",
-        "lev": 25,
-        "notional": 402427.2700099066
-      }
-    },
-    {
-      "account": "0x9950e5c61fe8255163864cf32872dc1e85e76cdc",
-      "equity": 80237.95433636008,
-      "oi": 688730.9744895184,
-      "uPnl": 3442.357733515131,
-      "volume": 0,
-      "vol30d": 0,
-      "pnl30d": 0,
-      "positionCount": 5,
-      "top": {
-        "symbol": "BTC",
-        "side": "long",
-        "lev": 50,
-        "notional": 339395.20723659534
-      }
-    },
-    {
-      "account": "0x7d1eb7c855bf2692b0d4cc1e49193a3845bc9199",
-      "equity": 33851.55281709685,
-      "oi": 670002.8333485001,
-      "uPnl": -1360.4557614999972,
-      "volume": 0,
-      "vol30d": 0,
-      "pnl30d": 0,
-      "positionCount": 2,
-      "top": {
-        "symbol": "SPY",
-        "side": "short",
-        "lev": 25,
-        "notional": 337492.9132935
-      }
-    },
-    {
-      "account": "0x938a104179a2d23dec249a968ecd5b4f8b857cac",
-      "equity": 3655083.864876528,
-      "oi": 609575.7796434029,
-      "uPnl": 2651.688143773663,
-      "volume": 227065.6899436999,
-      "vol30d": 227065.6899436999,
-      "pnl30d": 197.32958885547532,
-      "positionCount": 26,
-      "top": {
-        "symbol": "BTC",
-        "side": "short",
-        "lev": 50,
-        "notional": 235661.05740293863
-      }
-    },
-    {
-      "account": "0xd29d002b1126077670d716772fc49f3fd44ceecb",
-      "equity": 1309106.9713147376,
-      "oi": 589536.3679747352,
-      "uPnl": 1881.3050197686987,
-      "volume": 77156.69159799999,
-      "vol30d": 77156.69159799999,
-      "pnl30d": 89.43174685053386,
-      "positionCount": 36,
-      "top": {
-        "symbol": "XAG",
-        "side": "long",
-        "lev": 20,
-        "notional": 100139.88324052835
-      }
-    },
-    {
-      "account": "0x640505b150cd27108cea5b60c1c6f178c209199d",
-      "equity": 31053.558065281475,
-      "oi": 559921.2328462,
-      "uPnl": -3235.015540667502,
-      "volume": 0,
-      "vol30d": 0,
-      "pnl30d": 0,
-      "positionCount": 2,
-      "top": {
-        "symbol": "SPY",
-        "side": "long",
-        "lev": 20,
-        "notional": 280612.9
-      }
-    },
-    {
-      "account": "0xf2cc1f13c507be2722f6d748572f00f10d02eabb",
-      "equity": 37894.23604531631,
-      "oi": 535591.1279638926,
-      "uPnl": -4129.970843948071,
-      "volume": 0,
-      "vol30d": 0,
-      "pnl30d": 0,
-      "positionCount": 6,
-      "top": {
-        "symbol": "SPY",
-        "side": "short",
-        "lev": 20,
-        "notional": 177229.2
-      }
-    },
-    {
-      "account": "0x29c792a175627a15c60f5288e55d1cf7d95f2157",
-      "equity": 211313.5196697288,
-      "oi": 497741.88661,
-      "uPnl": -5438.005521133592,
-      "volume": 0,
-      "vol30d": 0,
-      "pnl30d": 0,
-      "positionCount": 1,
-      "top": {
-        "symbol": "PUMP",
-        "side": "long",
-        "lev": 10,
-        "notional": 497741.88661
-      }
-    },
-    {
-      "account": "0xdf7782f0700c19cdddc22a76ad65ba196d935505",
-      "equity": 112893.35059935211,
-      "oi": 436420.0825210539,
-      "uPnl": -28605.914801746098,
-      "volume": 0,
-      "vol30d": 0,
-      "pnl30d": 0,
-      "positionCount": 2,
-      "top": {
-        "symbol": "BTC",
-        "side": "long",
-        "lev": 50,
-        "notional": 419586.82012105413
-      }
-    }
-  ],
-  "byUpnl": [
-    {
-      "account": "0xabbc45d1726e3231e6fbad61eb72aef71b035787",
-      "equity": 2376580.150855678,
-      "oi": 6468395.105598423,
-      "uPnl": 168258.2347709555,
-      "volume": 0,
-      "vol30d": 0,
-      "pnl30d": 0,
-      "positionCount": 7,
-      "top": {
-        "symbol": "BTC",
-        "side": "short",
-        "lev": 25,
-        "notional": 2295177.189348182
-      }
-    },
-    {
-      "account": "0xb3b60225e0b7806793bc9379209d93979f686b77",
-      "equity": 129068.76524818147,
-      "oi": 1436605.6712016056,
-      "uPnl": 34089.08474596482,
-      "volume": 0,
-      "vol30d": 0,
-      "pnl30d": 0,
-      "positionCount": 6,
-      "top": {
-        "symbol": "BZ",
-        "side": "long",
-        "lev": 20,
-        "notional": 313014.1712832154
-      }
-    },
-    {
-      "account": "0x94a10582fac7dd7402b295e439ddb8d02189b2e0",
-      "equity": 82587.54496003117,
-      "oi": 64936.67035697355,
-      "uPnl": 18798.05063145296,
-      "volume": 0,
-      "vol30d": 0,
-      "pnl30d": 0,
-      "positionCount": 1,
-      "top": {
-        "symbol": "ETH",
-        "side": "short",
-        "lev": 25,
-        "notional": 64936.67035697355
-      }
-    },
-    {
-      "account": "0xe816dfd214c127649ec3ff09467a5ea20c22c00e",
-      "equity": 25611.005310193297,
-      "oi": 50241.058815358294,
-      "uPnl": 9451.412863641706,
-      "volume": 0,
-      "vol30d": 0,
-      "pnl30d": 0,
-      "positionCount": 1,
-      "top": {
-        "symbol": "XAG",
-        "side": "short",
-        "lev": 20,
-        "notional": 50241.058815358294
-      }
-    },
-    {
-      "account": "0x8787377c96931ae992b66a8c2d2c17c632dca529",
-      "equity": 41486.30625933716,
-      "oi": 387149.88121333346,
-      "uPnl": 9227.26681515379,
-      "volume": 0,
-      "vol30d": 0,
-      "pnl30d": 0,
-      "positionCount": 4,
-      "top": {
-        "symbol": "BZ",
-        "side": "long",
-        "lev": 20,
-        "notional": 191419.28298880364
-      }
-    },
-    {
-      "account": "0x8a912dc9c0bd9ba719d5d2d710e6af637d30c8b5",
-      "equity": 20963.774361930606,
-      "oi": 16966.33494,
-      "uPnl": 9006.095619388085,
-      "volume": 0,
-      "vol30d": 0,
-      "pnl30d": 0,
-      "positionCount": 1,
-      "top": {
-        "symbol": "PUMP",
-        "side": "short",
-        "lev": 3,
-        "notional": 16966.33494
-      }
-    },
-    {
-      "account": "0xec996def07d35e4519886d0d681952c13c8a5bcf",
-      "equity": 142642.59161785088,
-      "oi": 90641.670765,
-      "uPnl": 8833.118545096906,
-      "volume": 0,
-      "vol30d": 0,
-      "pnl30d": 0,
-      "positionCount": 1,
-      "top": {
-        "symbol": "XMR",
-        "side": "short",
-        "lev": 10,
-        "notional": 90641.670765
-      }
-    },
-    {
-      "account": "0x5b236d19f680ff47e7bf2a9eb88fc5cc03d443a8",
-      "equity": 84531.17031362143,
-      "oi": 57085.50774499891,
-      "uPnl": 7328.51979618549,
-      "volume": 0,
-      "vol30d": 0,
-      "pnl30d": 0,
-      "positionCount": 2,
-      "top": {
-        "symbol": "SOXL",
-        "side": "long",
-        "lev": 10,
-        "notional": 45669.22711999891
-      }
-    },
-    {
-      "account": "0x080fc395599cd2322b66f6495c1f06d3f94f347f",
-      "equity": 124410.78986972044,
-      "oi": 1518866.2084781008,
-      "uPnl": 6088.227393110753,
-      "volume": 0,
-      "vol30d": 0,
-      "pnl30d": 0,
-      "positionCount": 28,
-      "top": {
-        "symbol": "ETH",
-        "side": "short",
-        "lev": 50,
-        "notional": 502859.70236204565
-      }
-    },
-    {
-      "account": "0x852f63a41ae1431b849b457eca94936cfa5bff86",
-      "equity": 63743.39722385971,
-      "oi": 110700.64267999999,
-      "uPnl": 5898.764576200042,
-      "volume": 0,
-      "vol30d": 0,
-      "pnl30d": 0,
-      "positionCount": 1,
-      "top": {
-        "symbol": "HYPE",
-        "side": "short",
-        "lev": 20,
-        "notional": 110700.64267999999
-      }
-    },
-    {
-      "account": "0x6e25aa2d1d629f0a34feb6d2c4d47eaebf683e43",
-      "equity": 27038.06669596668,
-      "oi": 222805.16569000002,
-      "uPnl": 5705.065744252851,
-      "volume": 0,
-      "vol30d": 311192.8735519996,
-      "pnl30d": 760.902957380785,
-      "positionCount": 1,
-      "top": {
-        "symbol": "SPY",
-        "side": "long",
-        "lev": 25,
-        "notional": 222805.16569000002
-      }
-    },
-    {
-      "account": "0x2f017e7323c07ddac134b1a2205a0f668a5e2a9f",
-      "equity": 28234.927748613605,
-      "oi": 170309.5158382422,
-      "uPnl": 5544.617985068859,
-      "volume": 0,
-      "vol30d": 0,
-      "pnl30d": 0,
-      "positionCount": 2,
-      "top": {
-        "symbol": "XAU",
-        "side": "long",
-        "lev": 25,
-        "notional": 88118.451873958
-      }
-    },
-    {
-      "account": "0xe1c08667421e480e63edda9b37b8405aa51ed19b",
-      "equity": 47709.62249835993,
-      "oi": 82338.79179698453,
-      "uPnl": 5330.699193341291,
+      "account": "0x338df6890f7ec875ab6defb856519f26c4689044",
+      "equity": 24467.956791492168,
+      "oi": 333535.9150352591,
+      "uPnl": -7212.445424329938,
       "volume": 0,
       "vol30d": 0,
       "pnl30d": 0,
       "positionCount": 9,
       "top": {
-        "symbol": "META",
-        "side": "long",
-        "lev": 7,
-        "notional": 10945.446450000001
-      }
-    },
-    {
-      "account": "0xdbefc021b25d05b7b6c67968f692a516db60099d",
-      "equity": 11571.755703429633,
-      "oi": 75812.26177254,
-      "uPnl": 4158.736316540004,
-      "volume": 0,
-      "vol30d": 0,
-      "pnl30d": 0,
-      "positionCount": 1,
-      "top": {
-        "symbol": "QQQ",
-        "side": "long",
-        "lev": 20,
-        "notional": 75812.26177254
-      }
-    },
-    {
-      "account": "0x79b83b84404f84a1cf203419e30602702f6d9fdc",
-      "equity": 13868.001773290272,
-      "oi": 94446.11769242221,
-      "uPnl": 3963.763340422207,
-      "volume": 0,
-      "vol30d": 0,
-      "pnl30d": 0,
-      "positionCount": 1,
-      "top": {
-        "symbol": "QQQ",
-        "side": "long",
-        "lev": 25,
-        "notional": 94446.11769242221
-      }
-    },
-    {
-      "account": "0xf6cf6b6c408dc950d57de75f7aee8bd0a90621d9",
-      "equity": 20757.846231587366,
-      "oi": 81943.835444,
-      "uPnl": 3872.627194000003,
-      "volume": 0,
-      "vol30d": 0,
-      "pnl30d": 0,
-      "positionCount": 3,
-      "top": {
-        "symbol": "AAPL",
-        "side": "long",
-        "lev": 10,
-        "notional": 35367.135444
-      }
-    },
-    {
-      "account": "0x9950e5c61fe8255163864cf32872dc1e85e76cdc",
-      "equity": 80237.95433636008,
-      "oi": 688730.9744895184,
-      "uPnl": 3442.357733515131,
-      "volume": 0,
-      "vol30d": 0,
-      "pnl30d": 0,
-      "positionCount": 5,
-      "top": {
-        "symbol": "BTC",
-        "side": "long",
-        "lev": 50,
-        "notional": 339395.20723659534
-      }
-    },
-    {
-      "account": "0xcffa899615f1b52115d67f75481a91f0717db263",
-      "equity": 7587.149613576621,
-      "oi": 41899.92711660462,
-      "uPnl": 2833.029219773354,
-      "volume": 0,
-      "vol30d": 0,
-      "pnl30d": 0,
-      "positionCount": 4,
-      "top": {
-        "symbol": "BTC",
-        "side": "short",
-        "lev": 25,
-        "notional": 14985.243575751932
-      }
-    },
-    {
-      "account": "0x938a104179a2d23dec249a968ecd5b4f8b857cac",
-      "equity": 3655083.864876528,
-      "oi": 609575.7796434029,
-      "uPnl": 2651.688143773663,
-      "volume": 227065.6899436999,
-      "vol30d": 227065.6899436999,
-      "pnl30d": 197.32958885547532,
-      "positionCount": 26,
-      "top": {
-        "symbol": "BTC",
-        "side": "short",
-        "lev": 50,
-        "notional": 235661.05740293863
-      }
-    },
-    {
-      "account": "0xb840de964a35b6603b1bcadc511b6f5b1f872e9c",
-      "equity": 48880.363562197344,
-      "oi": 59940.97430300773,
-      "uPnl": 2604.0103931427584,
-      "volume": 0,
-      "vol30d": 0,
-      "pnl30d": 0,
-      "positionCount": 1,
-      "top": {
-        "symbol": "BTC",
-        "side": "long",
-        "lev": 5,
-        "notional": 59940.97430300773
-      }
-    }
-  ],
-  "byVolume": [
-    {
-      "account": "0x6c538c89739e7d5e15846fafd338533a4dddca14",
-      "equity": 67943.9286692543,
-      "oi": 762073.115827953,
-      "uPnl": -5296.681032552926,
-      "volume": 1074285.0086904,
-      "vol30d": 1662815.4820054017,
-      "pnl30d": 6442.159911265197,
-      "positionCount": 2,
-      "top": {
-        "symbol": "ETH",
-        "side": "short",
-        "lev": 25,
-        "notional": 402427.2700099066
-      }
-    },
-    {
-      "account": "0x468fb194f44259ec10c016eb8eeaccef1d35ffbe",
-      "equity": 1925.3977703253433,
-      "oi": 40026.70964,
-      "uPnl": -42.18658999999487,
-      "volume": 793733.7712336002,
-      "vol30d": 1842685.9806276984,
-      "pnl30d": -1987.1622761134738,
-      "positionCount": 1,
-      "top": {
-        "symbol": "MSFT",
+        "symbol": "MU",
         "side": "short",
         "lev": 20,
-        "notional": 40026.70964
+        "notional": 79104.91265935155
       }
-    },
-    {
-      "account": "0xa5581d1d6cbe0304c4a911367c8088c137e1fcf9",
-      "equity": 34165.81271070401,
-      "oi": 328977.69848925126,
-      "uPnl": -9217.757674251292,
-      "volume": 772214.9617540004,
-      "vol30d": 772214.9617540004,
-      "pnl30d": 8095.592403183199,
-      "positionCount": 5,
-      "top": {
-        "symbol": "MON",
-        "side": "short",
-        "lev": 10,
-        "notional": 66724.5457979445
-      }
-    },
-    {
-      "account": "0xf98f0e7dd8e5189cb05664c0b220b7789c749ef0",
-      "equity": 9709.378182633476,
-      "oi": 54474.585008690614,
-      "uPnl": 19.985291690611575,
-      "volume": 676064.068106,
-      "vol30d": 2650245.100189001,
-      "pnl30d": -16973.572242262326,
-      "positionCount": 1,
-      "top": {
-        "symbol": "XAU",
-        "side": "long",
-        "lev": 25,
-        "notional": 54474.585008690614
-      }
-    },
-    {
-      "account": "0xc455dbd3cd7d97a7f52a06ae88d45bb3a8f9d04c",
-      "equity": 646.3431452279409,
-      "oi": 17867.205620240544,
-      "uPnl": 2.8241002405462554,
-      "volume": 604159.3325738001,
-      "vol30d": 1050399.0130669998,
-      "pnl30d": -39.91426010429549,
-      "positionCount": 1,
-      "top": {
-        "symbol": "BTC",
-        "side": "long",
-        "lev": 30,
-        "notional": 17867.205620240544
-      }
-    },
-    {
-      "account": "0xb93b1460f366eb4094a3d081298e8611abe73e07",
-      "equity": 172.18057266905407,
-      "oi": 0,
-      "uPnl": 0,
-      "volume": 340684.3430140001,
-      "vol30d": 379893.61010700034,
-      "pnl30d": 9.903250820722835,
-      "positionCount": 0,
-      "top": null
-    },
-    {
-      "account": "0x4f9c6d4bf6e65ba146886a09380db91e9eb503c6",
-      "equity": 410.56375020994795,
-      "oi": 0,
-      "uPnl": 0,
-      "volume": 308051.7578500001,
-      "vol30d": 321083.47226199985,
-      "pnl30d": -141.04499594354846,
-      "positionCount": 0,
-      "top": null
-    },
-    {
-      "account": "0xcd3bc5ca32710fca7a8d1d9f809431ccc1f6d7ad",
-      "equity": 16580.164107597575,
-      "oi": 258167.63608831124,
-      "uPnl": -370.38386911630715,
-      "volume": 270765.9321706001,
-      "vol30d": 270765.9321706001,
-      "pnl30d": 371.7583034234311,
-      "positionCount": 19,
-      "top": {
-        "symbol": "BTC",
-        "side": "short",
-        "lev": 25,
-        "notional": 97145.25811534717
-      }
-    },
-    {
-      "account": "0x24292f0bd3b48aa41b52a663f58d817da4ba9ae9",
-      "equity": 2308.330263467866,
-      "oi": 19680.667221596945,
-      "uPnl": 127.93284121705906,
-      "volume": 269320.0743000001,
-      "vol30d": 1295784.7414269997,
-      "pnl30d": 1694.8201097991523,
-      "positionCount": 3,
-      "top": {
-        "symbol": "PLTR",
-        "side": "short",
-        "lev": 12,
-        "notional": 10673.159125
-      }
-    },
-    {
-      "account": "0x1b5cbfd25f301914b06f34e61e21c653b9d21f1f",
-      "equity": 5356.00978008186,
-      "oi": 57942.45935999999,
-      "uPnl": -225.40026000000867,
-      "volume": 229413.44894600008,
-      "vol30d": 229413.44894600008,
-      "pnl30d": 244.79634663317344,
-      "positionCount": 1,
-      "top": {
-        "symbol": "HYPE",
-        "side": "long",
-        "lev": 10,
-        "notional": 57942.45935999999
-      }
-    },
-    {
-      "account": "0x938a104179a2d23dec249a968ecd5b4f8b857cac",
-      "equity": 3655083.864876528,
-      "oi": 609575.7796434029,
-      "uPnl": 2651.688143773663,
-      "volume": 227065.6899436999,
-      "vol30d": 227065.6899436999,
-      "pnl30d": 197.32958885547532,
-      "positionCount": 26,
-      "top": {
-        "symbol": "BTC",
-        "side": "short",
-        "lev": 50,
-        "notional": 235661.05740293863
-      }
-    },
-    {
-      "account": "0x5e0e6958383ed9599be656647e68c3f9e9ab5213",
-      "equity": 661.4029481149764,
-      "oi": 6827.45679603549,
-      "uPnl": -13.559958164509943,
-      "volume": 182005.2160342,
-      "vol30d": 182005.2160342,
-      "pnl30d": 285.5044191809773,
-      "positionCount": 1,
-      "top": {
-        "symbol": "BTC",
-        "side": "long",
-        "lev": 10,
-        "notional": 6827.45679603549
-      }
-    },
-    {
-      "account": "0x49687b7aba7eede045a52cd241f8869de5e0fd05",
-      "equity": 1924.13261072222,
-      "oi": 45723.072352494055,
-      "uPnl": -192.90610943497163,
-      "volume": 164380.409108,
-      "vol30d": 1349026.5719860003,
-      "pnl30d": 561.7070202234408,
-      "positionCount": 4,
-      "top": {
-        "symbol": "XAU",
-        "side": "short",
-        "lev": 25,
-        "notional": 28192.41356149768
-      }
-    },
-    {
-      "account": "0xb046a1fcf4b6a29899af0ab2b7eabc065fe9ac1d",
-      "equity": 1665.8202212804763,
-      "oi": 30532.6066175612,
-      "uPnl": -41.26143136723116,
-      "volume": 154698.812596,
-      "vol30d": 1214714.376459,
-      "pnl30d": 2529.2890495082634,
-      "positionCount": 3,
-      "top": {
-        "symbol": "XAU",
-        "side": "short",
-        "lev": 25,
-        "notional": 18061.59340548146
-      }
-    },
-    {
-      "account": "0xd42a08d2f4cb730ff8485f744abed7368712c112",
-      "equity": 16657.114823688466,
-      "oi": 250465.78673445323,
-      "uPnl": -14909.619993195327,
-      "volume": 152969.19505600003,
-      "vol30d": 3766017.305114797,
-      "pnl30d": -16514.347757840107,
-      "positionCount": 4,
-      "top": {
-        "symbol": "SPY",
-        "side": "long",
-        "lev": 25,
-        "notional": 102279.41439300001
-      }
-    },
-    {
-      "account": "0xeebe926954951b48d0c681f8f6f3e05d47dfc216",
-      "equity": 3554.967585848217,
-      "oi": 26146.38329142751,
-      "uPnl": -219.80600857248794,
-      "volume": 152511.3327,
-      "vol30d": 906357.7042574999,
-      "pnl30d": -3424.944188604103,
-      "positionCount": 2,
-      "top": {
-        "symbol": "HOOD",
-        "side": "short",
-        "lev": 10,
-        "notional": 20514.405
-      }
-    },
-    {
-      "account": "0xa59f36815668d0f9ca977b366e7cd1d23f509b54",
-      "equity": 3482.611684829944,
-      "oi": 40547.04415667146,
-      "uPnl": -62.23496134302978,
-      "volume": 151197.464805,
-      "vol30d": 1567002.4298659991,
-      "pnl30d": -2561.4821704972496,
-      "positionCount": 3,
-      "top": {
-        "symbol": "XAU",
-        "side": "short",
-        "lev": 18,
-        "notional": 20103.664015507242
-      }
-    },
-    {
-      "account": "0x72c5cd18a51d53db34072546a7a38a4f73600d92",
-      "equity": 1165.5681375748093,
-      "oi": 0,
-      "uPnl": 0,
-      "volume": 150191.40826,
-      "vol30d": 2349636.4250584994,
-      "pnl30d": -25571.90838937059,
-      "positionCount": 0,
-      "top": null
-    },
-    {
-      "account": "0x37524ee93247de66e4b51c064d4747b5f8951f1f",
-      "equity": 1499.8421749830397,
-      "oi": 70465.38515831207,
-      "uPnl": -141.89991040946194,
-      "volume": 148338.9738523,
-      "vol30d": 1017922.9657870996,
-      "pnl30d": -560.9187222235464,
-      "positionCount": 2,
-      "top": {
-        "symbol": "ETH",
-        "side": "short",
-        "lev": 50,
-        "notional": 35304.609041910764
-      }
-    },
-    {
-      "account": "0xdb93440afab57da665126084eddf9ac9f91c9a82",
-      "equity": 1591.4656293225287,
-      "oi": 12569.622311340721,
-      "uPnl": -5.187336740720739,
-      "volume": 141412.25429260003,
-      "vol30d": 503984.8615629002,
-      "pnl30d": -186.20462308576,
-      "positionCount": 1,
-      "top": {
-        "symbol": "BTC",
-        "side": "short",
-        "lev": 50,
-        "notional": 12569.622311340721
-      }
-    }
-  ],
-  "byEquity": [
-    {
-      "account": "0x938a104179a2d23dec249a968ecd5b4f8b857cac",
-      "equity": 3655083.864876528,
-      "oi": 609575.7796434029,
-      "uPnl": 2651.688143773663,
-      "volume": 227065.6899436999,
-      "vol30d": 227065.6899436999,
-      "pnl30d": 197.32958885547532,
-      "positionCount": 26,
-      "top": {
-        "symbol": "BTC",
-        "side": "short",
-        "lev": 50,
-        "notional": 235661.05740293863
-      }
-    },
-    {
-      "account": "0xabbc45d1726e3231e6fbad61eb72aef71b035787",
-      "equity": 2376580.150855678,
-      "oi": 6468395.105598423,
-      "uPnl": 168258.2347709555,
-      "volume": 0,
-      "vol30d": 0,
-      "pnl30d": 0,
-      "positionCount": 7,
-      "top": {
-        "symbol": "BTC",
-        "side": "short",
-        "lev": 25,
-        "notional": 2295177.189348182
-      }
-    },
-    {
-      "account": "0xd29d002b1126077670d716772fc49f3fd44ceecb",
-      "equity": 1309106.9713147376,
-      "oi": 589536.3679747352,
-      "uPnl": 1881.3050197686987,
-      "volume": 77156.69159799999,
-      "vol30d": 77156.69159799999,
-      "pnl30d": 89.43174685053386,
-      "positionCount": 36,
-      "top": {
-        "symbol": "XAG",
-        "side": "long",
-        "lev": 20,
-        "notional": 100139.88324052835
-      }
-    },
-    {
-      "account": "0xa51c3d367e895988232750d297d8904cd712ab91",
-      "equity": 337416.4269676867,
-      "oi": 0,
-      "uPnl": 0,
-      "volume": 0,
-      "vol30d": 17970.8997,
-      "pnl30d": -84.273781988,
-      "positionCount": 0,
-      "top": null
     },
     {
       "account": "0x48a0344a36fa81a2010c24b0f41c298ef95eedfa",
-      "equity": 322217.9250381113,
-      "oi": 361428.42751797393,
-      "uPnl": 662.1865219547726,
+      "equity": 345857.22170893516,
+      "oi": 315153.06451265013,
+      "uPnl": 13041.309202386881,
       "volume": 0,
       "vol30d": 0,
       "pnl30d": 0,
@@ -1028,110 +258,768 @@
         "symbol": "VVV",
         "side": "short",
         "lev": 2,
-        "notional": 198483.81643797396
+        "notional": 169156.573595096
       }
     },
     {
-      "account": "0x29c792a175627a15c60f5288e55d1cf7d95f2157",
-      "equity": 211313.5196697288,
-      "oi": 497741.88661,
-      "uPnl": -5438.005521133592,
+      "account": "0x83b7ddea3a8a1c14cccfef6ceddf45f4f01c164d",
+      "equity": 10247.690092770765,
+      "oi": 312844.2,
+      "uPnl": -2380.79999999998,
+      "volume": 0,
+      "vol30d": 0,
+      "pnl30d": 0,
+      "positionCount": 2,
+      "top": {
+        "symbol": "QQQ",
+        "side": "short",
+        "lev": 25,
+        "notional": 158792.4
+      }
+    },
+    {
+      "account": "0xe17934fd871bc3a7365dbf76df854c0cc777b3a2",
+      "equity": 18272.528457101915,
+      "oi": 286656.3117991042,
+      "uPnl": -5520.067760552115,
+      "volume": 0,
+      "vol30d": 0,
+      "pnl30d": 0,
+      "positionCount": 2,
+      "top": {
+        "symbol": "BZ",
+        "side": "long",
+        "lev": 20,
+        "notional": 149926.7117991042
+      }
+    },
+    {
+      "account": "0x0bd27fac898a59680b9dc92bb7378df610825e8d",
+      "equity": 5871.7898809849685,
+      "oi": 278452.77382812276,
+      "uPnl": -17343.15082405979,
+      "volume": 0,
+      "vol30d": 0,
+      "pnl30d": 0,
+      "positionCount": 8,
+      "top": {
+        "symbol": "XAU",
+        "side": "short",
+        "lev": 25,
+        "notional": 112415.00882146844
+      }
+    },
+    {
+      "account": "0x7adc2aa2a3be3323a78a3f5df078688b719199de",
+      "equity": 18191.674131458127,
+      "oi": 270011.37,
+      "uPnl": 751.9317890000129,
+      "volume": 0,
+      "vol30d": 0,
+      "pnl30d": 0,
+      "positionCount": 2,
+      "top": {
+        "symbol": "SPY",
+        "side": "long",
+        "lev": 25,
+        "notional": 176059.2
+      }
+    }
+  ],
+  "byUpnl": [
+    {
+      "account": "0x0077f2a592dd51ef5fcc3a3678c277248264cccd",
+      "equity": 170226.37115148897,
+      "oi": 2016695.10382389,
+      "uPnl": 59173.81446267247,
+      "volume": 378684.7580029,
+      "vol30d": 1076458.0569243003,
+      "pnl30d": 16039.217893049448,
+      "positionCount": 12,
+      "top": {
+        "symbol": "BTC",
+        "side": "short",
+        "lev": 50,
+        "notional": 756112.1592936671
+      }
+    },
+    {
+      "account": "0x92ca4551fbf9999617f5239c5ab0e043019bbf30",
+      "equity": 66286.11921042588,
+      "oi": 206041.9253974824,
+      "uPnl": 29204.348389105828,
+      "volume": 64344.4417093,
+      "vol30d": 1291010.4517010003,
+      "pnl30d": 19459.718689416404,
+      "positionCount": 1,
+      "top": {
+        "symbol": "BTC",
+        "side": "short",
+        "lev": 43,
+        "notional": 206041.9253974824
+      }
+    },
+    {
+      "account": "0xc6945f6decf927bc91d8127251e345f918ecb8c9",
+      "equity": 94093.94128387631,
+      "oi": 357362.42083255906,
+      "uPnl": 22616.041747904754,
+      "volume": 0,
+      "vol30d": 0,
+      "pnl30d": 0,
+      "positionCount": 12,
+      "top": {
+        "symbol": "BTC",
+        "side": "long",
+        "lev": 25,
+        "notional": 67187.63030897289
+      }
+    },
+    {
+      "account": "0x852f63a41ae1431b849b457eca94936cfa5bff86",
+      "equity": 87839.20302298006,
+      "oi": 99186.49820007307,
+      "uPnl": 17412.90905612696,
+      "volume": 0,
+      "vol30d": 0,
+      "pnl30d": 0,
+      "positionCount": 1,
+      "top": {
+        "symbol": "HYPE",
+        "side": "short",
+        "lev": 20,
+        "notional": 99186.49820007307
+      }
+    },
+    {
+      "account": "0x62b8998df7b3306b35fab57e88cbd3761c0eed1b",
+      "equity": 35606.74883556094,
+      "oi": 155314.75528644776,
+      "uPnl": 14757.55839555227,
+      "volume": 0,
+      "vol30d": 0,
+      "pnl30d": 0,
+      "positionCount": 3,
+      "top": {
+        "symbol": "BNB",
+        "side": "short",
+        "lev": 20,
+        "notional": 61619.51528644774
+      }
+    },
+    {
+      "account": "0x48a0344a36fa81a2010c24b0f41c298ef95eedfa",
+      "equity": 345857.22170893516,
+      "oi": 315153.06451265013,
+      "uPnl": 13041.309202386881,
+      "volume": 0,
+      "vol30d": 0,
+      "pnl30d": 0,
+      "positionCount": 2,
+      "top": {
+        "symbol": "VVV",
+        "side": "short",
+        "lev": 2,
+        "notional": 169156.573595096
+      }
+    },
+    {
+      "account": "0x8a912dc9c0bd9ba719d5d2d710e6af637d30c8b5",
+      "equity": 24787.395229897236,
+      "oi": 15124.793217853901,
+      "uPnl": 10847.63734153418,
       "volume": 0,
       "vol30d": 0,
       "pnl30d": 0,
       "positionCount": 1,
       "top": {
         "symbol": "PUMP",
-        "side": "long",
-        "lev": 10,
-        "notional": 497741.88661
+        "side": "short",
+        "lev": 3,
+        "notional": 15124.793217853901
       }
     },
     {
-      "account": "0x123f1c8d9f49bba27083e3b1510bdb0a2cad4919",
-      "equity": 187450.55558645914,
-      "oi": 2675316.62961784,
-      "uPnl": -10160.432241271257,
+      "account": "0x5de2f45bb23180f49762dbafee319a4987651f50",
+      "equity": 46527.21689364755,
+      "oi": 106190.83847408707,
+      "uPnl": 10151.962836483941,
+      "volume": 114554.95357930004,
+      "vol30d": 426181.3984723998,
+      "pnl30d": -638.316047270629,
+      "positionCount": 1,
+      "top": {
+        "symbol": "BTC",
+        "side": "short",
+        "lev": 7,
+        "notional": 106190.83847408707
+      }
+    },
+    {
+      "account": "0x5b236d19f680ff47e7bf2a9eb88fc5cc03d443a8",
+      "equity": 80188.58832260124,
+      "oi": 106828.54890774493,
+      "uPnl": 5545.185188105504,
       "volume": 0,
       "vol30d": 0,
       "pnl30d": 0,
-      "positionCount": 7,
+      "positionCount": 3,
       "top": {
-        "symbol": "SPY",
-        "side": "short",
-        "lev": 25,
-        "notional": 812300.5
+        "symbol": "ZEC",
+        "side": "long",
+        "lev": 10,
+        "notional": 49141.035611713494
       }
     },
     {
-      "account": "0xec996def07d35e4519886d0d681952c13c8a5bcf",
-      "equity": 142642.59161785088,
-      "oi": 90641.670765,
-      "uPnl": 8833.118545096906,
+      "account": "0x668b3cb300b0890102fee88183adfe6ad3de5d8f",
+      "equity": 75163.68399950609,
+      "oi": 783878.0541095,
+      "uPnl": 5091.0821072131075,
+      "volume": 0,
+      "vol30d": 0,
+      "pnl30d": 0,
+      "positionCount": 2,
+      "top": {
+        "symbol": "SPY",
+        "side": "long",
+        "lev": 25,
+        "notional": 433866.72125
+      }
+    },
+    {
+      "account": "0xa81366d43ca9d191dd6dd3e7fa29c3932505ceb6",
+      "equity": 28480.689958998235,
+      "oi": 104007.06853332193,
+      "uPnl": 4458.888178242346,
+      "volume": 0,
+      "vol30d": 0,
+      "pnl30d": 0,
+      "positionCount": 3,
+      "top": {
+        "symbol": "NVDA",
+        "side": "short",
+        "lev": 15,
+        "notional": 51822.9349155
+      }
+    },
+    {
+      "account": "0xfe4a27286f072eedbe96299889d27945c74df32e",
+      "equity": 22530.459329131325,
+      "oi": 39179.62625843805,
+      "uPnl": 4323.373741561901,
       "volume": 0,
       "vol30d": 0,
       "pnl30d": 0,
       "positionCount": 1,
       "top": {
-        "symbol": "XMR",
+        "symbol": "PUMP",
         "side": "short",
         "lev": 10,
-        "notional": 90641.670765
+        "notional": 39179.62625843805
       }
     },
     {
-      "account": "0xb3b60225e0b7806793bc9379209d93979f686b77",
-      "equity": 129068.76524818147,
-      "oi": 1436605.6712016056,
-      "uPnl": 34089.08474596482,
+      "account": "0x938a104179a2d23dec249a968ecd5b4f8b857cac",
+      "equity": 3718192.0928242924,
+      "oi": 1237007.4932544122,
+      "uPnl": 4244.376009628487,
       "volume": 0,
       "vol30d": 0,
       "pnl30d": 0,
-      "positionCount": 6,
+      "positionCount": 26,
       "top": {
-        "symbol": "BZ",
+        "symbol": "BTC",
+        "side": "short",
+        "lev": 50,
+        "notional": 770466.6775860062
+      }
+    },
+    {
+      "account": "0x6e25aa2d1d629f0a34feb6d2c4d47eaebf683e43",
+      "equity": 24235.699470894266,
+      "oi": 221334.29044,
+      "uPnl": 4234.190494252851,
+      "volume": 0,
+      "vol30d": 0,
+      "pnl30d": 0,
+      "positionCount": 1,
+      "top": {
+        "symbol": "SPY",
         "side": "long",
-        "lev": 20,
-        "notional": 313014.1712832154
+        "lev": 25,
+        "notional": 221334.29044
       }
     },
     {
-      "account": "0x05e6ffff89d05b7ed820dfedb665e430252c8132",
-      "equity": 125195.65939087523,
-      "oi": 1558423.6743188158,
-      "uPnl": -40172.68317114509,
+      "account": "0xf75c80c791e161aff4aec2109a3aed6ec8dfecb5",
+      "equity": 33153.296746779175,
+      "oi": 524715.175,
+      "uPnl": 4184.02499999998,
       "volume": 0,
       "vol30d": 0,
       "pnl30d": 0,
-      "positionCount": 50,
+      "positionCount": 2,
       "top": {
-        "symbol": "AMZN",
+        "symbol": "QQQ",
+        "side": "long",
+        "lev": 25,
+        "notional": 267962.175
+      }
+    },
+    {
+      "account": "0x9886a2b2f9835d35384d141255376faecd6f29f1",
+      "equity": 33473.90110603199,
+      "oi": 51438.58663262755,
+      "uPnl": 4005.4196173724486,
+      "volume": 0,
+      "vol30d": 0,
+      "pnl30d": 0,
+      "positionCount": 2,
+      "top": {
+        "symbol": "BNB",
         "side": "short",
         "lev": 20,
-        "notional": 130673.16885999999
+        "notional": 46214.63646483581
       }
     },
     {
-      "account": "0x080fc395599cd2322b66f6495c1f06d3f94f347f",
-      "equity": 124410.78986972044,
-      "oi": 1518866.2084781008,
-      "uPnl": 6088.227393110753,
+      "account": "0x06453f99650515950478a7f396fb266e33d2e453",
+      "equity": 52466.44791301915,
+      "oi": 52889.82480495075,
+      "uPnl": 3274.4951950491254,
       "volume": 0,
       "vol30d": 0,
       "pnl30d": 0,
-      "positionCount": 28,
+      "positionCount": 2,
+      "top": {
+        "symbol": "PUMP",
+        "side": "short",
+        "lev": 10,
+        "notional": 44403.576426229796
+      }
+    },
+    {
+      "account": "0xd29d002b1126077670d716772fc49f3fd44ceecb",
+      "equity": 1309567.1708191126,
+      "oi": 580863.7864526913,
+      "uPnl": 3174.455352502942,
+      "volume": 0,
+      "vol30d": 0,
+      "pnl30d": 0,
+      "positionCount": 36,
+      "top": {
+        "symbol": "XAU",
+        "side": "long",
+        "lev": 50,
+        "notional": 95834.16973699791
+      }
+    },
+    {
+      "account": "0xc3218deaebec9a0b64451d930f2843eea759a6df",
+      "equity": 25726.098435681917,
+      "oi": 65243.86248353079,
+      "uPnl": 3065.310255347381,
+      "volume": 0,
+      "vol30d": 0,
+      "pnl30d": 0,
+      "positionCount": 1,
+      "top": {
+        "symbol": "BTC",
+        "side": "short",
+        "lev": 7,
+        "notional": 65243.86248353079
+      }
+    },
+    {
+      "account": "0x2495b04056334175ff6c38724c79d25b260ddaed",
+      "equity": 16156.466412171432,
+      "oi": 30992.557829369034,
+      "uPnl": 2916.2396184727386,
+      "volume": 0,
+      "vol30d": 0,
+      "pnl30d": 0,
+      "positionCount": 3,
+      "top": {
+        "symbol": "BTC",
+        "side": "short",
+        "lev": 25,
+        "notional": 25235.750866369035
+      }
+    }
+  ],
+  "byVolume": [
+    {
+      "account": "0x123f1c8d9f49bba27083e3b1510bdb0a2cad4919",
+      "equity": 133948.0191665128,
+      "oi": 2051200.3402241773,
+      "uPnl": -35038.86702340685,
+      "volume": 2040478.5309716002,
+      "vol30d": 4473712.016918592,
+      "pnl30d": 675.3825756719955,
+      "positionCount": 6,
+      "top": {
+        "symbol": "SPY",
+        "side": "short",
+        "lev": 25,
+        "notional": 806938
+      }
+    },
+    {
+      "account": "0x44a40187b36d2797cf4b5ee9fb98c581abfd65d7",
+      "equity": 23352.59178011969,
+      "oi": 52831.262922431386,
+      "uPnl": -342.73707756861404,
+      "volume": 1592077.6083018002,
+      "vol30d": 3858370.0364333997,
+      "pnl30d": -186.07465985250764,
+      "positionCount": 1,
+      "top": {
+        "symbol": "BTC",
+        "side": "long",
+        "lev": 25,
+        "notional": 52831.262922431386
+      }
+    },
+    {
+      "account": "0xe0f5ba4abfdeee1a1d904ad20d0879cf5e4a32ad",
+      "equity": 17462.391845305952,
+      "oi": 108027.26955,
+      "uPnl": -3063.773848000006,
+      "volume": 842547.8834240002,
+      "vol30d": 2913377.1751659987,
+      "pnl30d": 1027.2483825940049,
+      "positionCount": 2,
+      "top": {
+        "symbol": "GOOGL",
+        "side": "short",
+        "lev": 10,
+        "notional": 82386.72915
+      }
+    },
+    {
+      "account": "0x468fb194f44259ec10c016eb8eeaccef1d35ffbe",
+      "equity": 667.6292499965597,
+      "oi": 14632.72390274058,
+      "uPnl": -122.98615725941958,
+      "volume": 823193.6747286,
+      "vol30d": 1803591.6402681994,
+      "pnl30d": -2163.637413734555,
+      "positionCount": 1,
+      "top": {
+        "symbol": "NVDA",
+        "side": "long",
+        "lev": 20,
+        "notional": 14632.72390274058
+      }
+    },
+    {
+      "account": "0xc455dbd3cd7d97a7f52a06ae88d45bb3a8f9d04c",
+      "equity": 3.43190048143e-7,
+      "oi": 0,
+      "uPnl": 0,
+      "volume": 752764.4019363002,
+      "vol30d": 836770.5210562,
+      "pnl30d": -328.51630213116687,
+      "positionCount": 0,
+      "top": null
+    },
+    {
+      "account": "0x027b40b52f3093eb7f465b8b07694a8cebb36c40",
+      "equity": 6763.6246135004785,
+      "oi": 119206.75,
+      "uPnl": 400.5441709999886,
+      "volume": 467759.97777199995,
+      "vol30d": 3213442.002594999,
+      "pnl30d": 7905.84105688601,
+      "positionCount": 1,
+      "top": {
+        "symbol": "SPY",
+        "side": "short",
+        "lev": 20,
+        "notional": 119206.75
+      }
+    },
+    {
+      "account": "0x85da8d39752c87ffd0f8f6baa186009d6c0379de",
+      "equity": 4472.253280825068,
+      "oi": 0,
+      "uPnl": 0,
+      "volume": 404246.2632349999,
+      "vol30d": 2568330.501952,
+      "pnl30d": 1431.1668757720001,
+      "positionCount": 0,
+      "top": null
+    },
+    {
+      "account": "0x0077f2a592dd51ef5fcc3a3678c277248264cccd",
+      "equity": 170226.37115148897,
+      "oi": 2016695.10382389,
+      "uPnl": 59173.81446267247,
+      "volume": 378684.7580029,
+      "vol30d": 1076458.0569243003,
+      "pnl30d": 16039.217893049448,
+      "positionCount": 12,
+      "top": {
+        "symbol": "BTC",
+        "side": "short",
+        "lev": 50,
+        "notional": 756112.1592936671
+      }
+    },
+    {
+      "account": "0x78191a55faf0642167fc1f569527e7239909a7f9",
+      "equity": 2039.8597721732663,
+      "oi": 6390.688851056791,
+      "uPnl": 459.206477539764,
+      "volume": 350227.40013669996,
+      "vol30d": 643149.1990997003,
+      "pnl30d": -13552.082023118663,
+      "positionCount": 2,
       "top": {
         "symbol": "ETH",
         "side": "short",
         "lev": 50,
-        "notional": 502859.70236204565
+        "notional": 4589.35411045357
       }
     },
     {
-      "account": "0xdf7782f0700c19cdddc22a76ad65ba196d935505",
-      "equity": 112893.35059935211,
-      "oi": 436420.0825210539,
-      "uPnl": -28605.914801746098,
+      "account": "0xb09ebae8079fd5ac70957588bde0e4648a3779cb",
+      "equity": 1731.2167658896205,
+      "oi": 38911.7468025,
+      "uPnl": 73.22031750000028,
+      "volume": 306686.44640200003,
+      "vol30d": 3844749.5014300016,
+      "pnl30d": -4698.12458529991,
+      "positionCount": 1,
+      "top": {
+        "symbol": "QQQ",
+        "side": "short",
+        "lev": 25,
+        "notional": 38911.7468025
+      }
+    },
+    {
+      "account": "0x185edafd8fd2d9255cfee29a9da94423a3df5a8c",
+      "equity": 87.36620632944154,
+      "oi": 0,
+      "uPnl": 0,
+      "volume": 281216.7298686001,
+      "vol30d": 408575.49187180016,
+      "pnl30d": -836.1773993453688,
+      "positionCount": 0,
+      "top": null
+    },
+    {
+      "account": "0xf98f0e7dd8e5189cb05664c0b220b7789c749ef0",
+      "equity": 9112.842158628971,
+      "oi": 142392.34450719337,
+      "uPnl": -55.42261719335147,
+      "volume": 280840.241349,
+      "vol30d": 2554425.7404089994,
+      "pnl30d": -7089.564971239,
+      "positionCount": 1,
+      "top": {
+        "symbol": "XAU",
+        "side": "short",
+        "lev": 25,
+        "notional": 142392.34450719337
+      }
+    },
+    {
+      "account": "0xa9c141f6da361437ebfdcf2ff5e61232151033d4",
+      "equity": 1847.569805539848,
+      "oi": 26001.079137523382,
+      "uPnl": 57.72577851318063,
+      "volume": 273845.90325719997,
+      "vol30d": 1277395.2263366997,
+      "pnl30d": -303.65951532844934,
+      "positionCount": 2,
+      "top": {
+        "symbol": "BTC",
+        "side": "short",
+        "lev": 50,
+        "notional": 15321.066247505101
+      }
+    },
+    {
+      "account": "0x874ccd286e0590100a1b16bb846ce05650702218",
+      "equity": 6570.747729891567,
+      "oi": 49097.57190917732,
+      "uPnl": 881.3199996226853,
+      "volume": 271631.567916,
+      "vol30d": 4697464.897170997,
+      "pnl30d": -17779.559625121194,
+      "positionCount": 1,
+      "top": {
+        "symbol": "BTC",
+        "side": "short",
+        "lev": 50,
+        "notional": 49097.57190917732
+      }
+    },
+    {
+      "account": "0xd3d0c32fa8c5977f549ac9793904680254a493b6",
+      "equity": 7.34263008553e-7,
+      "oi": 0,
+      "uPnl": 0,
+      "volume": 252422.01795190005,
+      "vol30d": 402829.2382386999,
+      "pnl30d": -136.5853590883003,
+      "positionCount": 0,
+      "top": null
+    },
+    {
+      "account": "0x01a4c3cbdc016a58adfd5dffc359724322d2a2f3",
+      "equity": 5332.938289651629,
+      "oi": 10566.252584486278,
+      "uPnl": 151.23130511372293,
+      "volume": 223618.09918000005,
+      "vol30d": 459346.08399430005,
+      "pnl30d": 1377.3196537695903,
+      "positionCount": 1,
+      "top": {
+        "symbol": "BTC",
+        "side": "short",
+        "lev": 25,
+        "notional": 10566.252584486278
+      }
+    },
+    {
+      "account": "0x295c8228f0f4b64bede7916d3cbbff108b5cfbaf",
+      "equity": 691.0139236274003,
+      "oi": 12205.72901716375,
+      "uPnl": 21.72901716375054,
+      "volume": 187061.93255389994,
+      "vol30d": 276642.26260390005,
+      "pnl30d": -1154.379570999999,
+      "positionCount": 1,
+      "top": {
+        "symbol": "ETH",
+        "side": "long",
+        "lev": 20,
+        "notional": 12205.72901716375
+      }
+    },
+    {
+      "account": "0x080fc395599cd2322b66f6495c1f06d3f94f347f",
+      "equity": 112765.69887921811,
+      "oi": 360264.1043050698,
+      "uPnl": -3704.585976153103,
+      "volume": 173497.2563571001,
+      "vol30d": 173497.2563571001,
+      "pnl30d": 7815.056029905251,
+      "positionCount": 16,
+      "top": {
+        "symbol": "PUMP",
+        "side": "short",
+        "lev": 10,
+        "notional": 107555.93873639006
+      }
+    },
+    {
+      "account": "0xb046a1fcf4b6a29899af0ab2b7eabc065fe9ac1d",
+      "equity": 1759.8541425924498,
+      "oi": 36010.61773025333,
+      "uPnl": 55.94347125333876,
+      "volume": 172719.75360500003,
+      "vol30d": 1297202.8972349996,
+      "pnl30d": 1139.8335079186386,
+      "positionCount": 4,
+      "top": {
+        "symbol": "XAU",
+        "side": "long",
+        "lev": 25,
+        "notional": 20278.16872460862
+      }
+    },
+    {
+      "account": "0x514340ddb654f0fe4d15d2de4bbb776657cbfcdc",
+      "equity": 11684.738786704023,
+      "oi": 44799.91303532123,
+      "uPnl": 217.5625353212254,
+      "volume": 167470.9703048,
+      "vol30d": 215013.69767380017,
+      "pnl30d": -2959.329758613519,
+      "positionCount": 1,
+      "top": {
+        "symbol": "HYPE",
+        "side": "long",
+        "lev": 4,
+        "notional": 44799.91303532123
+      }
+    }
+  ],
+  "byEquity": [
+    {
+      "account": "0x938a104179a2d23dec249a968ecd5b4f8b857cac",
+      "equity": 3718192.0928242924,
+      "oi": 1237007.4932544122,
+      "uPnl": 4244.376009628487,
+      "volume": 0,
+      "vol30d": 0,
+      "pnl30d": 0,
+      "positionCount": 26,
+      "top": {
+        "symbol": "BTC",
+        "side": "short",
+        "lev": 50,
+        "notional": 770466.6775860062
+      }
+    },
+    {
+      "account": "0xd29d002b1126077670d716772fc49f3fd44ceecb",
+      "equity": 1309567.1708191126,
+      "oi": 580863.7864526913,
+      "uPnl": 3174.455352502942,
+      "volume": 0,
+      "vol30d": 0,
+      "pnl30d": 0,
+      "positionCount": 36,
+      "top": {
+        "symbol": "XAU",
+        "side": "long",
+        "lev": 50,
+        "notional": 95834.16973699791
+      }
+    },
+    {
+      "account": "0x48a0344a36fa81a2010c24b0f41c298ef95eedfa",
+      "equity": 345857.22170893516,
+      "oi": 315153.06451265013,
+      "uPnl": 13041.309202386881,
+      "volume": 0,
+      "vol30d": 0,
+      "pnl30d": 0,
+      "positionCount": 2,
+      "top": {
+        "symbol": "VVV",
+        "side": "short",
+        "lev": 2,
+        "notional": 169156.573595096
+      }
+    },
+    {
+      "account": "0x0077f2a592dd51ef5fcc3a3678c277248264cccd",
+      "equity": 170226.37115148897,
+      "oi": 2016695.10382389,
+      "uPnl": 59173.81446267247,
+      "volume": 378684.7580029,
+      "vol30d": 1076458.0569243003,
+      "pnl30d": 16039.217893049448,
+      "positionCount": 12,
+      "top": {
+        "symbol": "BTC",
+        "side": "short",
+        "lev": 50,
+        "notional": 756112.1592936671
+      }
+    },
+    {
+      "account": "0x2b6afceebc807b6746971d2475a9d11f9b962539",
+      "equity": 149922.5918183817,
+      "oi": 96872.46776317692,
+      "uPnl": -2316.917676823091,
       "volume": 0,
       "vol30d": 0,
       "pnl30d": 0,
@@ -1140,28 +1028,44 @@
         "symbol": "BTC",
         "side": "long",
         "lev": 50,
-        "notional": 419586.82012105413
+        "notional": 58114.38921467453
       }
     },
     {
-      "account": "0x4e587b749ed7650189f240d24c1173a61e70f536",
-      "equity": 110906.10214294946,
-      "oi": 123682.49786135889,
-      "uPnl": -2742.040430656968,
+      "account": "0x123f1c8d9f49bba27083e3b1510bdb0a2cad4919",
+      "equity": 133948.0191665128,
+      "oi": 2051200.3402241773,
+      "uPnl": -35038.86702340685,
+      "volume": 2040478.5309716002,
+      "vol30d": 4473712.016918592,
+      "pnl30d": 675.3825756719955,
+      "positionCount": 6,
+      "top": {
+        "symbol": "SPY",
+        "side": "short",
+        "lev": 25,
+        "notional": 806938
+      }
+    },
+    {
+      "account": "0xec996def07d35e4519886d0d681952c13c8a5bcf",
+      "equity": 131083.65551499237,
+      "oi": 39634.3980630164,
+      "uPnl": 343.6114669835998,
       "volume": 0,
       "vol30d": 0,
       "pnl30d": 0,
-      "positionCount": 6,
+      "positionCount": 1,
       "top": {
-        "symbol": "HYPE",
-        "side": "long",
-        "lev": 20,
-        "notional": 66868
+        "symbol": "ANT",
+        "side": "short",
+        "lev": 10,
+        "notional": 39634.3980630164
       }
     },
     {
       "account": "0x695d0af9b7cc595037ff89ed4d510d0624fbcfa1",
-      "equity": 91807.41385129259,
+      "equity": 125246.92070004772,
       "oi": 0,
       "uPnl": 0,
       "volume": 0,
@@ -1171,99 +1075,195 @@
       "top": null
     },
     {
-      "account": "0x0077f2a592dd51ef5fcc3a3678c277248264cccd",
-      "equity": 86211.88129892651,
-      "oi": 2552050.0987695297,
-      "uPnl": -17594.84530735682,
+      "account": "0x080fc395599cd2322b66f6495c1f06d3f94f347f",
+      "equity": 112765.69887921811,
+      "oi": 360264.1043050698,
+      "uPnl": -3704.585976153103,
+      "volume": 173497.2563571001,
+      "vol30d": 173497.2563571001,
+      "pnl30d": 7815.056029905251,
+      "positionCount": 16,
+      "top": {
+        "symbol": "PUMP",
+        "side": "short",
+        "lev": 10,
+        "notional": 107555.93873639006
+      }
+    },
+    {
+      "account": "0x05e6ffff89d05b7ed820dfedb665e430252c8132",
+      "equity": 107902.06951641603,
+      "oi": 1585876.5408806584,
+      "uPnl": -50023.215242160484,
+      "volume": 10137.683928199996,
+      "vol30d": 10137.683928199996,
+      "pnl30d": -51.36946715655645,
+      "positionCount": 48,
+      "top": {
+        "symbol": "AMZN",
+        "side": "short",
+        "lev": 20,
+        "notional": 128989.48259407438
+      }
+    },
+    {
+      "account": "0xc6945f6decf927bc91d8127251e345f918ecb8c9",
+      "equity": 94093.94128387631,
+      "oi": 357362.42083255906,
+      "uPnl": 22616.041747904754,
       "volume": 0,
       "vol30d": 0,
       "pnl30d": 0,
       "positionCount": 12,
       "top": {
         "symbol": "BTC",
+        "side": "long",
+        "lev": 25,
+        "notional": 67187.63030897289
+      }
+    },
+    {
+      "account": "0x852f63a41ae1431b849b457eca94936cfa5bff86",
+      "equity": 87839.20302298006,
+      "oi": 99186.49820007307,
+      "uPnl": 17412.90905612696,
+      "volume": 0,
+      "vol30d": 0,
+      "pnl30d": 0,
+      "positionCount": 1,
+      "top": {
+        "symbol": "HYPE",
         "side": "short",
-        "lev": 50,
-        "notional": 1061302.3633454256
+        "lev": 20,
+        "notional": 99186.49820007307
       }
     },
     {
       "account": "0x5b236d19f680ff47e7bf2a9eb88fc5cc03d443a8",
-      "equity": 84531.17031362143,
-      "oi": 57085.50774499891,
-      "uPnl": 7328.51979618549,
+      "equity": 80188.58832260124,
+      "oi": 106828.54890774493,
+      "uPnl": 5545.185188105504,
+      "volume": 0,
+      "vol30d": 0,
+      "pnl30d": 0,
+      "positionCount": 3,
+      "top": {
+        "symbol": "ZEC",
+        "side": "long",
+        "lev": 10,
+        "notional": 49141.035611713494
+      }
+    },
+    {
+      "account": "0x668b3cb300b0890102fee88183adfe6ad3de5d8f",
+      "equity": 75163.68399950609,
+      "oi": 783878.0541095,
+      "uPnl": 5091.0821072131075,
       "volume": 0,
       "vol30d": 0,
       "pnl30d": 0,
       "positionCount": 2,
       "top": {
-        "symbol": "SOXL",
+        "symbol": "SPY",
         "side": "long",
-        "lev": 10,
-        "notional": 45669.22711999891
-      }
-    },
-    {
-      "account": "0x7b7c4240a04daea7ce7c68d2ae5f2178f031a56e",
-      "equity": 83352.21927199235,
-      "oi": 230546.24973829603,
-      "uPnl": -7986.943008296023,
-      "volume": 0,
-      "vol30d": 0,
-      "pnl30d": 0,
-      "positionCount": 1,
-      "top": {
-        "symbol": "NVDA",
-        "side": "short",
-        "lev": 20,
-        "notional": 230546.24973829603
-      }
-    },
-    {
-      "account": "0x94a10582fac7dd7402b295e439ddb8d02189b2e0",
-      "equity": 82587.54496003117,
-      "oi": 64936.67035697355,
-      "uPnl": 18798.05063145296,
-      "volume": 0,
-      "vol30d": 0,
-      "pnl30d": 0,
-      "positionCount": 1,
-      "top": {
-        "symbol": "ETH",
-        "side": "short",
         "lev": 25,
-        "notional": 64936.67035697355
+        "notional": 433866.72125
       }
     },
     {
-      "account": "0x9950e5c61fe8255163864cf32872dc1e85e76cdc",
-      "equity": 80237.95433636008,
-      "oi": 688730.9744895184,
-      "uPnl": 3442.357733515131,
-      "volume": 0,
-      "vol30d": 0,
-      "pnl30d": 0,
-      "positionCount": 5,
+      "account": "0x92ca4551fbf9999617f5239c5ab0e043019bbf30",
+      "equity": 66286.11921042588,
+      "oi": 206041.9253974824,
+      "uPnl": 29204.348389105828,
+      "volume": 64344.4417093,
+      "vol30d": 1291010.4517010003,
+      "pnl30d": 19459.718689416404,
+      "positionCount": 1,
       "top": {
         "symbol": "BTC",
-        "side": "long",
-        "lev": 50,
-        "notional": 339395.20723659534
+        "side": "short",
+        "lev": 43,
+        "notional": 206041.9253974824
       }
     },
     {
-      "account": "0x324d248a471e20ce83ab3cf59f91ac25de24c666",
-      "equity": 78284.83130737071,
-      "oi": 235153.99972778012,
-      "uPnl": -1801.892563610115,
+      "account": "0x7d1eb7c855bf2692b0d4cc1e49193a3845bc9199",
+      "equity": 52472.495618212844,
+      "oi": 945125.413006,
+      "uPnl": -800.8755290000263,
       "volume": 0,
       "vol30d": 0,
       "pnl30d": 0,
-      "positionCount": 13,
+      "positionCount": 2,
       "top": {
-        "symbol": "XAU",
+        "symbol": "SPY",
+        "side": "short",
+        "lev": 25,
+        "notional": 481980.91300600005
+      }
+    },
+    {
+      "account": "0x06453f99650515950478a7f396fb266e33d2e453",
+      "equity": 52466.44791301915,
+      "oi": 52889.82480495075,
+      "uPnl": 3274.4951950491254,
+      "volume": 0,
+      "vol30d": 0,
+      "pnl30d": 0,
+      "positionCount": 2,
+      "top": {
+        "symbol": "PUMP",
+        "side": "short",
+        "lev": 10,
+        "notional": 44403.576426229796
+      }
+    },
+    {
+      "account": "0x27a2f36bd901097fba08ceb91d7c7ca9c57bd19a",
+      "equity": 47639.07887762627,
+      "oi": 50682.828859825844,
+      "uPnl": -342.24115982586056,
+      "volume": 0,
+      "vol30d": 0,
+      "pnl30d": 0,
+      "positionCount": 4,
+      "top": {
+        "symbol": "SOXL",
+        "side": "short",
+        "lev": 10,
+        "notional": 20789.2721199995
+      }
+    },
+    {
+      "account": "0x5de2f45bb23180f49762dbafee319a4987651f50",
+      "equity": 46527.21689364755,
+      "oi": 106190.83847408707,
+      "uPnl": 10151.962836483941,
+      "volume": 114554.95357930004,
+      "vol30d": 426181.3984723998,
+      "pnl30d": -638.316047270629,
+      "positionCount": 1,
+      "top": {
+        "symbol": "BTC",
+        "side": "short",
+        "lev": 7,
+        "notional": 106190.83847408707
+      }
+    },
+    {
+      "account": "0x62b8998df7b3306b35fab57e88cbd3761c0eed1b",
+      "equity": 35606.74883556094,
+      "oi": 155314.75528644776,
+      "uPnl": 14757.55839555227,
+      "volume": 0,
+      "vol30d": 0,
+      "pnl30d": 0,
+      "positionCount": 3,
+      "top": {
+        "symbol": "BNB",
         "side": "short",
         "lev": 20,
-        "notional": 63188.70279058082
+        "notional": 61619.51528644774
       }
     }
   ],
@@ -1273,2099 +1273,2099 @@
       "label": "Shrimp (<$1k)",
       "min": 0,
       "max": 1000,
-      "count": 2086,
-      "equity": 205874.32207188016,
-      "uPnl": -158568.73551023667,
-      "longUsd": 4077080.9146335456,
-      "shortUsd": 1248081.8870891281
+      "count": 2034,
+      "equity": 124741.43594381695,
+      "uPnl": -264065.19985419797,
+      "longUsd": 1895099.9620050844,
+      "shortUsd": 856594.3758848782
     },
     {
       "tier": "fish",
       "label": "Fish ($1k–$10k)",
       "min": 1000,
       "max": 10000,
-      "count": 370,
-      "equity": 1164167.0019983018,
-      "uPnl": -145224.1067633439,
-      "longUsd": 4499147.238599147,
-      "shortUsd": 3942979.2083877125
+      "count": 350,
+      "equity": 1167041.3084489685,
+      "uPnl": -95154.14578158922,
+      "longUsd": 2990051.6982779116,
+      "shortUsd": 3221814.7555479705
     },
     {
       "tier": "dolphin",
       "label": "Dolphin ($10k–$100k)",
       "min": 10000,
       "max": 100000,
-      "count": 68,
-      "equity": 2225845.2178443926,
-      "uPnl": -99165.83491374855,
-      "longUsd": 8106783.739844827,
-      "shortUsd": 8046569.674114872
+      "count": 58,
+      "equity": 1628778.9641574023,
+      "uPnl": 45251.02434834573,
+      "longUsd": 4479486.621512639,
+      "shortUsd": 4216908.897522205
     },
     {
       "tier": "shark",
       "label": "Shark ($100k–$1M)",
       "min": 100000,
       "max": 1000000,
-      "count": 10,
-      "equity": 1803515.6861309153,
-      "uPnl": -37446.458959825744,
-      "longUsd": 4165366.38096793,
-      "shortUsd": 4533760.367923819
+      "count": 8,
+      "equity": 1276952.548455993,
+      "uPnl": -18524.850786500578,
+      "longUsd": 1922010.3738494203,
+      "shortUsd": 4543685.645723217
     },
     {
       "tier": "whale",
       "label": "Whale (≥$1M)",
       "min": 1000000,
       "max": null,
-      "count": 3,
-      "equity": 7340770.987046943,
-      "uPnl": 172791.22793449785,
-      "longUsd": 933232.0503359316,
-      "shortUsd": 6734275.20288063
+      "count": 2,
+      "equity": 5027759.2636434045,
+      "uPnl": 7418.831362131428,
+      "longUsd": 601852.7296345158,
+      "shortUsd": 1216018.5500725876
     }
   ],
   "marketSkew": [
     {
-      "symbol": "BTC",
-      "longUsd": 3263290.338941286,
-      "shortUsd": 5569295.505651462,
-      "netUsd": -2306005.166710176,
-      "totalUsd": 8832585.844592748,
-      "longPct": 36.946035921508205
-    },
-    {
       "symbol": "SPY",
-      "longUsd": 3430543.0651310007,
-      "shortUsd": 3216069.001060002,
-      "netUsd": 214474.0640709987,
-      "totalUsd": 6646612.066191003,
-      "longPct": 51.613408921230366
+      "longUsd": 2373794.236246,
+      "shortUsd": 2847778.0268820007,
+      "netUsd": -473983.7906360007,
+      "totalUsd": 5221572.263128001,
+      "longPct": 45.46129243501018
     },
     {
-      "symbol": "ETH",
-      "longUsd": 2377697.9285659483,
-      "shortUsd": 3792754.614882075,
-      "netUsd": -1415056.686316127,
-      "totalUsd": 6170452.5434480235,
-      "longPct": 38.533606924676235
+      "symbol": "BTC",
+      "longUsd": 1598981.969464348,
+      "shortUsd": 2188384.9201124934,
+      "netUsd": -589402.9506481455,
+      "totalUsd": 3787366.889576841,
+      "longPct": 42.21882949510077
     },
     {
       "symbol": "QQQ",
-      "longUsd": 2392451.1035555713,
-      "shortUsd": 2343693.378424339,
-      "netUsd": 48757.72513123229,
-      "totalUsd": 4736144.48197991,
-      "longPct": 50.51474068534802
+      "longUsd": 1566572.4430785,
+      "shortUsd": 1858278.779487,
+      "netUsd": -291706.3364085001,
+      "totalUsd": 3424851.2225655,
+      "longPct": 45.74132834608232
     },
     {
       "symbol": "XAU",
-      "longUsd": 1262280.3626906783,
-      "shortUsd": 1058264.6890634305,
-      "netUsd": 204015.6736272478,
-      "totalUsd": 2320545.0517541086,
-      "longPct": 54.39585677237837
+      "longUsd": 1223266.7762092699,
+      "shortUsd": 1674026.9797148085,
+      "netUsd": -450760.20350553864,
+      "totalUsd": 2897293.7559240786,
+      "longPct": 42.221013099139974
+    },
+    {
+      "symbol": "ETH",
+      "longUsd": 1327948.225596491,
+      "shortUsd": 147130.90900514612,
+      "netUsd": 1180817.3165913448,
+      "totalUsd": 1475079.1346016373,
+      "longPct": 90.02555825285395
     },
     {
       "symbol": "HYPE",
-      "longUsd": 965317.1468800004,
-      "shortUsd": 1143313.7447599997,
-      "netUsd": -177996.59787999932,
-      "totalUsd": 2108630.89164,
-      "longPct": 45.77933249043977
-    },
-    {
-      "symbol": "CL",
-      "longUsd": 567801.8212068059,
-      "shortUsd": 833687.0853117629,
-      "netUsd": -265885.264104957,
-      "totalUsd": 1401488.9065185688,
-      "longPct": 40.51418591798057
-    },
-    {
-      "symbol": "BZ",
-      "longUsd": 732132.2425464076,
-      "shortUsd": 525018.2054164276,
-      "netUsd": 207114.03712998005,
-      "totalUsd": 1257150.4479628352,
-      "longPct": 58.23744037420503
-    },
-    {
-      "symbol": "XAG",
-      "longUsd": 723375.4038063115,
-      "shortUsd": 476146.9433658889,
-      "netUsd": 247228.46044042264,
-      "totalUsd": 1199522.3471722004,
-      "longPct": 60.305287809904016
+      "longUsd": 860250.5962307912,
+      "shortUsd": 206015.49309929102,
+      "netUsd": 654235.1031315002,
+      "totalUsd": 1066266.0893300823,
+      "longPct": 80.67879161113271
     },
     {
       "symbol": "GOOGL",
-      "longUsd": 491106.6413302811,
-      "shortUsd": 396475.8375982491,
-      "netUsd": 94630.80373203201,
-      "totalUsd": 887582.4789285301,
-      "longPct": 55.33081747209951
+      "longUsd": 82752.226975,
+      "shortUsd": 449851.34785249986,
+      "netUsd": -367099.12087749987,
+      "totalUsd": 532603.5748274999,
+      "longPct": 15.537302204890729
+    },
+    {
+      "symbol": "XAG",
+      "longUsd": 190729.3709946228,
+      "shortUsd": 245389.29803032137,
+      "netUsd": -54659.92703569858,
+      "totalUsd": 436118.6690249442,
+      "longPct": 43.73336537531115
     },
     {
       "symbol": "PUMP",
-      "longUsd": 525463.68313,
-      "shortUsd": 299541.45354,
-      "netUsd": 225922.22959,
-      "totalUsd": 825005.13667,
-      "longPct": 63.69217108767944
-    },
-    {
-      "symbol": "NVDA",
-      "longUsd": 423159.3417296518,
-      "shortUsd": 398702.6881624136,
-      "netUsd": 24456.653567238187,
-      "totalUsd": 821862.0298920653,
-      "longPct": 51.48788073166308
+      "longUsd": 2370.2367898813072,
+      "shortUsd": 389315.8213417594,
+      "netUsd": -386945.5845518781,
+      "totalUsd": 391686.0581316407,
+      "longPct": 0.6051368795681517
     },
     {
       "symbol": "BNB",
-      "longUsd": 403169.69917459274,
-      "shortUsd": 355025.983382755,
-      "netUsd": 48143.71579183772,
-      "totalUsd": 758195.6825573477,
-      "longPct": 53.174887228944115
-    },
-    {
-      "symbol": "SOL",
-      "longUsd": 169809.47137586662,
-      "shortUsd": 556907.8588600043,
-      "netUsd": -387098.3874841377,
-      "totalUsd": 726717.330235871,
-      "longPct": 23.36664674292981
-    },
-    {
-      "symbol": "AMZN",
-      "longUsd": 163520.155305,
-      "shortUsd": 328841.13970500004,
-      "netUsd": -165320.98440000004,
-      "totalUsd": 492361.29501,
-      "longPct": 33.21141547116916
-    },
-    {
-      "symbol": "ZEC",
-      "longUsd": 193805.95871499443,
-      "shortUsd": 220885.93354532737,
-      "netUsd": -27079.97483033294,
-      "totalUsd": 414691.89226032177,
-      "longPct": 46.73492834852272
+      "longUsd": 52122.9209888847,
+      "shortUsd": 300163.0368471871,
+      "netUsd": -248040.1158583024,
+      "totalUsd": 352285.9578360718,
+      "longPct": 14.795628332463625
     },
     {
       "symbol": "MU",
-      "longUsd": 305152.4977335025,
-      "shortUsd": 85672.62223892401,
-      "netUsd": 219479.87549457845,
-      "totalUsd": 390825.1199724265,
-      "longPct": 78.07903897145393
+      "longUsd": 137476.84737434145,
+      "shortUsd": 199276.76423315163,
+      "netUsd": -61799.916858810175,
+      "totalUsd": 336753.6116074931,
+      "longPct": 40.824164206612615
     },
     {
-      "symbol": "DRAM",
-      "longUsd": 198776.02659199998,
-      "shortUsd": 147867.91858799997,
-      "netUsd": 50908.10800400001,
-      "totalUsd": 346643.9451799999,
-      "longPct": 57.342996857707305
+      "symbol": "BZ",
+      "longUsd": 199120.94558721088,
+      "shortUsd": 135258.16342926444,
+      "netUsd": 63862.782157946436,
+      "totalUsd": 334379.1090164753,
+      "longPct": 59.549457552206086
+    },
+    {
+      "symbol": "CL",
+      "longUsd": 84428.904336,
+      "shortUsd": 242198.28427200002,
+      "netUsd": -157769.379936,
+      "totalUsd": 326627.18860800005,
+      "longPct": 25.8487068072361
+    },
+    {
+      "symbol": "AMZN",
+      "longUsd": 40411.78746347098,
+      "shortUsd": 283150.9051657159,
+      "netUsd": -242739.11770224493,
+      "totalUsd": 323562.6926291869,
+      "longPct": 12.489631340095247
     },
     {
       "symbol": "VVV",
-      "longUsd": 130301.64823428333,
-      "shortUsd": 203306.97317741672,
-      "netUsd": -73005.32494313338,
-      "totalUsd": 333608.62141170003,
-      "longPct": 39.05823766870837
+      "longUsd": 131057.22707855553,
+      "shortUsd": 170141.06485341946,
+      "netUsd": -39083.83777486393,
+      "totalUsd": 301198.291931975,
+      "longPct": 43.511942328064244
     },
     {
-      "symbol": "LLY",
-      "longUsd": 162360.11777999994,
-      "shortUsd": 146329.41637999998,
-      "netUsd": 16030.701399999962,
-      "totalUsd": 308689.5341599999,
-      "longPct": 52.596573519024936
+      "symbol": "NVDA",
+      "longUsd": 122462.77749881802,
+      "shortUsd": 177218.59439947872,
+      "netUsd": -54755.816900660706,
+      "totalUsd": 299681.37189829675,
+      "longPct": 40.86432757668314
+    },
+    {
+      "symbol": "ZEC",
+      "longUsd": 260621.1739588993,
+      "shortUsd": 25224.666118383157,
+      "netUsd": 235396.50784051616,
+      "totalUsd": 285845.84007728245,
+      "longPct": 91.17543004594249
     },
     {
       "symbol": "META",
-      "longUsd": 154306.86729999998,
-      "shortUsd": 137118.30485000001,
-      "netUsd": 17188.56244999997,
-      "totalUsd": 291425.17215,
-      "longPct": 52.949052465713706
-    },
-    {
-      "symbol": "AAPL",
-      "longUsd": 146211.98198174924,
-      "shortUsd": 140447.1389043773,
-      "netUsd": 5764.843077371945,
-      "totalUsd": 286659.12088612653,
-      "longPct": 51.00552235344048
-    },
-    {
-      "symbol": "NEAR",
-      "longUsd": 141042.31523499807,
-      "shortUsd": 132815.34332556624,
-      "netUsd": 8226.971909431828,
-      "totalUsd": 273857.6585605643,
-      "longPct": 51.50205255399356
-    },
-    {
-      "symbol": "XMR",
-      "longUsd": 128836.79397749997,
-      "shortUsd": 138425.3241375,
-      "netUsd": -9588.530160000024,
-      "totalUsd": 267262.11811499996,
-      "longPct": 48.206156145953656
-    },
-    {
-      "symbol": "HOOD",
-      "longUsd": 128887.55331000002,
-      "shortUsd": 114347.58549,
-      "netUsd": 14539.96782000002,
-      "totalUsd": 243235.13880000002,
-      "longPct": 52.98887074699259
-    },
-    {
-      "symbol": "MSFT",
-      "longUsd": 103379.44631999999,
-      "shortUsd": 125271.12044,
-      "netUsd": -21891.67412000001,
-      "totalUsd": 228650.56676,
-      "longPct": 45.2128537378658
-    },
-    {
-      "symbol": "INTC",
-      "longUsd": 129534.71491809003,
-      "shortUsd": 80293.67400365719,
-      "netUsd": 49241.040914432844,
-      "totalUsd": 209828.38892174722,
-      "longPct": 61.73364604462475
-    },
-    {
-      "symbol": "TSLA",
-      "longUsd": 77889.73211383815,
-      "shortUsd": 131121.3639795579,
-      "netUsd": -53231.631865719755,
-      "totalUsd": 209011.09609339607,
-      "longPct": 37.265835914775224
-    },
-    {
-      "symbol": "SPCX",
-      "longUsd": 119640.8292,
-      "shortUsd": 82920.34920000001,
-      "netUsd": 36720.47999999998,
-      "totalUsd": 202561.1784,
-      "longPct": 59.064046795651926
-    },
-    {
-      "symbol": "LIT",
-      "longUsd": 136351.26079586308,
-      "shortUsd": 57794.81525265887,
-      "netUsd": 78556.44554320422,
-      "totalUsd": 194146.07604852197,
-      "longPct": 70.23127305533875
-    },
-    {
-      "symbol": "WLD",
-      "longUsd": 93225.45464000001,
-      "shortUsd": 89879.61248,
-      "netUsd": 3345.8421600000147,
-      "totalUsd": 183105.06712000002,
-      "longPct": 50.913639969834165
-    },
-    {
-      "symbol": "ENA",
-      "longUsd": 102103.19163,
-      "shortUsd": 71841.934395,
-      "netUsd": 30261.257234999997,
-      "totalUsd": 173945.126025,
-      "longPct": 58.69850680111921
-    },
-    {
-      "symbol": "ANT",
-      "longUsd": 103694.905125,
-      "shortUsd": 65530.208625,
-      "netUsd": 38164.696500000005,
-      "totalUsd": 169225.11375000002,
-      "longPct": 61.27630989699955
-    },
-    {
-      "symbol": "AMD",
-      "longUsd": 86681.03358512613,
-      "shortUsd": 81209.29892518609,
-      "netUsd": 5471.734659940048,
-      "totalUsd": 167890.3325103122,
-      "longPct": 51.629556204376435
+      "longUsd": 96282.33106719356,
+      "shortUsd": 170526.94491750715,
+      "netUsd": -74244.61385031359,
+      "totalUsd": 266809.2759847007,
+      "longPct": 36.08657559293948
     },
     {
       "symbol": "SNDK",
-      "longUsd": 84706.64540914001,
-      "shortUsd": 81509.78311061386,
-      "netUsd": 3196.8622985261463,
-      "totalUsd": 166216.42851975386,
-      "longPct": 50.961656536299074
+      "longUsd": 104530.81952624564,
+      "shortUsd": 141404.96875728047,
+      "netUsd": -36874.149231034826,
+      "totalUsd": 245935.7882835261,
+      "longPct": 42.503297407751695
     },
     {
-      "symbol": "ARB",
-      "longUsd": 67831.0338635,
-      "shortUsd": 94499.03625300001,
-      "netUsd": -26668.00238950002,
-      "totalUsd": 162330.07011650002,
-      "longPct": 41.78587110497731
+      "symbol": "AAPL",
+      "longUsd": 94114.82548500001,
+      "shortUsd": 131451.13243499998,
+      "netUsd": -37336.30694999997,
+      "totalUsd": 225565.95792,
+      "longPct": 41.72386044102413
     },
     {
-      "symbol": "CRCL",
-      "longUsd": 99824.14149999798,
-      "shortUsd": 61367.77465999876,
-      "netUsd": 38456.36683999922,
-      "totalUsd": 161191.91615999673,
-      "longPct": 61.92875168808961
+      "symbol": "ANT",
+      "longUsd": 88984.5541360774,
+      "shortUsd": 123434.68175007965,
+      "netUsd": -34450.12761400225,
+      "totalUsd": 212419.23588615702,
+      "longPct": 41.89100566380314
     },
     {
-      "symbol": "TAO",
-      "longUsd": 60114.87529335009,
-      "shortUsd": 88689.55912142251,
-      "netUsd": -28574.683828072426,
-      "totalUsd": 148804.4344147726,
-      "longPct": 40.39857785809518
+      "symbol": "DRAM",
+      "longUsd": 47890.949026856026,
+      "shortUsd": 140773.11809385187,
+      "netUsd": -92882.16906699585,
+      "totalUsd": 188664.06712070788,
+      "longPct": 25.384245001044764
     },
     {
-      "symbol": "DOGE",
-      "longUsd": 105084.99894420002,
-      "shortUsd": 40182.1974108,
-      "netUsd": 64902.80153340002,
-      "totalUsd": 145267.19635500002,
-      "longPct": 72.33911136234512
+      "symbol": "SOL",
+      "longUsd": 94905.43840760298,
+      "shortUsd": 63950.91601193442,
+      "netUsd": 30954.52239566856,
+      "totalUsd": 158856.3544195374,
+      "longPct": 59.74292860640566
     },
     {
-      "symbol": "NBIS",
-      "longUsd": 80446.028525,
-      "shortUsd": 53751.958300000006,
-      "netUsd": 26694.070224999996,
-      "totalUsd": 134197.986825,
-      "longPct": 59.94577894071177
+      "symbol": "SPCX",
+      "longUsd": 16931.18466662776,
+      "shortUsd": 138154.35386200837,
+      "netUsd": -121223.16919538061,
+      "totalUsd": 155085.53852863613,
+      "longPct": 10.917320097838434
     },
     {
-      "symbol": "TTWO",
-      "longUsd": 74723.6508858148,
-      "shortUsd": 49926.21598512004,
-      "netUsd": 24797.43490069476,
-      "totalUsd": 124649.86687093484,
-      "longPct": 59.94683569392439
+      "symbol": "TSLA",
+      "longUsd": 49209.467300000004,
+      "shortUsd": 104027.49140000001,
+      "netUsd": -54818.02410000001,
+      "totalUsd": 153236.95870000002,
+      "longPct": 32.11331503670726
     },
     {
-      "symbol": "MON",
-      "longUsd": 48817.10212310286,
-      "shortUsd": 72514.42272556342,
-      "netUsd": -23697.32060246056,
-      "totalUsd": 121331.52484866627,
-      "longPct": 40.23447507479296
+      "symbol": "LIT",
+      "longUsd": 119362.71515000003,
+      "shortUsd": 28522.6637,
+      "netUsd": 90840.05145000003,
+      "totalUsd": 147885.37885000004,
+      "longPct": 80.71299277737896
+    },
+    {
+      "symbol": "NEAR",
+      "longUsd": 121974.75910438475,
+      "shortUsd": 25853.91231621253,
+      "netUsd": 96120.84678817222,
+      "totalUsd": 147828.67142059727,
+      "longPct": 82.51089449173644
+    },
+    {
+      "symbol": "MSFT",
+      "longUsd": 51534.33306886704,
+      "shortUsd": 80748.08120415031,
+      "netUsd": -29213.74813528327,
+      "totalUsd": 132282.41427301735,
+      "longPct": 38.95781109838641
     },
     {
       "symbol": "SOXL",
-      "longUsd": 77314.98048999815,
-      "shortUsd": 43817.357319998955,
-      "netUsd": 33497.6231699992,
-      "totalUsd": 121132.33780999712,
-      "longPct": 63.82687058452636
+      "longUsd": 54319.374394373415,
+      "shortUsd": 76609.9645897908,
+      "netUsd": -22290.59019541739,
+      "totalUsd": 130929.33898416422,
+      "longPct": 41.48754955598095
     },
     {
-      "symbol": "SKHYNIX",
-      "longUsd": 55244.353824,
-      "shortUsd": 42774.111984,
-      "netUsd": 12470.241839999995,
-      "totalUsd": 98018.46580800001,
-      "longPct": 56.36116967206306
+      "symbol": "LLY",
+      "longUsd": 13386.871002053587,
+      "shortUsd": 117123.0954379628,
+      "netUsd": -103736.22443590921,
+      "totalUsd": 130509.96644001637,
+      "longPct": 10.257355332480543
     },
     {
-      "symbol": "MSTR",
-      "longUsd": 67166.32863999918,
-      "shortUsd": 25683.023039999698,
-      "netUsd": 41483.30559999948,
-      "totalUsd": 92849.35167999887,
-      "longPct": 72.33903891056227
+      "symbol": "XMR",
+      "longUsd": 52223.64999051838,
+      "shortUsd": 69947.57089214685,
+      "netUsd": -17723.920901628466,
+      "totalUsd": 122171.22088266522,
+      "longPct": 42.74627822592903
     },
     {
-      "symbol": "XRP",
-      "longUsd": 56567.2457361618,
-      "shortUsd": 32736.768502497875,
-      "netUsd": 23830.477233663925,
-      "totalUsd": 89304.01423865967,
-      "longPct": 63.34233261339093
+      "symbol": "NBIS",
+      "longUsd": 42657.660079999994,
+      "shortUsd": 74779.86039999999,
+      "netUsd": -32122.200319999996,
+      "totalUsd": 117437.52047999998,
+      "longPct": 36.32370634669926
     },
     {
-      "symbol": "PLTR",
-      "longUsd": 42154.992345,
-      "shortUsd": 38180.79698,
-      "netUsd": 3974.1953649999996,
-      "totalUsd": 80335.78932499999,
-      "longPct": 52.47348995907809
+      "symbol": "TTWO",
+      "longUsd": 43728.02772,
+      "shortUsd": 72000.28404,
+      "netUsd": -28272.25632,
+      "totalUsd": 115728.31176,
+      "longPct": 37.78507355286075
     },
     {
-      "symbol": "ORCL",
-      "longUsd": 43853.481036415506,
-      "shortUsd": 35855.57168531379,
-      "netUsd": 7997.909351101713,
-      "totalUsd": 79709.0527217293,
-      "longPct": 55.01693915434114
-    },
-    {
-      "symbol": "STRK",
-      "longUsd": 36768.562518779785,
-      "shortUsd": 32036.206699274855,
-      "netUsd": 4732.35581950493,
-      "totalUsd": 68804.76921805464,
-      "longPct": 53.438973688369806
-    },
-    {
-      "symbol": "ONDO",
-      "longUsd": 30708.323496,
-      "shortUsd": 35732.037743999994,
-      "netUsd": -5023.714247999993,
-      "totalUsd": 66440.36124,
-      "longPct": 46.21938069402346
+      "symbol": "ENA",
+      "longUsd": 66913.51379506846,
+      "shortUsd": 45065.704439438,
+      "netUsd": 21847.80935563046,
+      "totalUsd": 111979.21823450646,
+      "longPct": 59.755296429144934
     },
     {
       "symbol": "CRWV",
-      "longUsd": 37879.078115000004,
-      "shortUsd": 23087.471729999997,
-      "netUsd": 14791.606385000006,
-      "totalUsd": 60966.549845,
-      "longPct": 62.13091967858264
+      "longUsd": 46508.81574175575,
+      "shortUsd": 52510.11662420586,
+      "netUsd": -6001.3008824501085,
+      "totalUsd": 99018.9323659616,
+      "longPct": 46.96961947626841
     },
     {
-      "symbol": "EWZ",
-      "longUsd": 23804.352000000003,
-      "shortUsd": 25771.5648,
-      "netUsd": -1967.2127999999975,
-      "totalUsd": 49575.916800000006,
-      "longPct": 48.01595923285073
+      "symbol": "INTC",
+      "longUsd": 7446.045544284993,
+      "shortUsd": 91074.49910808397,
+      "netUsd": -83628.45356379898,
+      "totalUsd": 98520.54465236896,
+      "longPct": 7.557860718856624
     },
     {
-      "symbol": "HIMS",
-      "longUsd": 23087.903913881302,
-      "shortUsd": 23128.4141233925,
-      "netUsd": -40.5102095111979,
-      "totalUsd": 46216.3180372738,
-      "longPct": 49.9561732617054
+      "symbol": "DOGE",
+      "longUsd": 26683.598181509555,
+      "shortUsd": 69087.71602414393,
+      "netUsd": -42404.11784263437,
+      "totalUsd": 95771.31420565349,
+      "longPct": 27.861785549074558
+    },
+    {
+      "symbol": "CRCL",
+      "longUsd": 3154.465274890248,
+      "shortUsd": 90253.81816945858,
+      "netUsd": -87099.35289456834,
+      "totalUsd": 93408.28344434882,
+      "longPct": 3.3770723094056523
+    },
+    {
+      "symbol": "XRP",
+      "longUsd": 19626.748257999996,
+      "shortUsd": 61969.462126000006,
+      "netUsd": -42342.713868000006,
+      "totalUsd": 81596.210384,
+      "longPct": 24.053504648848932
+    },
+    {
+      "symbol": "ARB",
+      "longUsd": 42539.375915512,
+      "shortUsd": 38233.89166399164,
+      "netUsd": 4305.484251520356,
+      "totalUsd": 80773.26757950365,
+      "longPct": 52.66516657090945
+    },
+    {
+      "symbol": "SKHYNIX",
+      "longUsd": 16487.163167,
+      "shortUsd": 53540.376128,
+      "netUsd": -37053.212961000005,
+      "totalUsd": 70027.539295,
+      "longPct": 23.543827661208695
+    },
+    {
+      "symbol": "MSTR",
+      "longUsd": 23123.093125,
+      "shortUsd": 46146.469000000005,
+      "netUsd": -23023.375875000005,
+      "totalUsd": 69269.562125,
+      "longPct": 33.38131845452315
+    },
+    {
+      "symbol": "HOOD",
+      "longUsd": 23695.097506424478,
+      "shortUsd": 41787.474041149515,
+      "netUsd": -18092.376534725037,
+      "totalUsd": 65482.57154757399,
+      "longPct": 36.18534969905643
+    },
+    {
+      "symbol": "AMD",
+      "longUsd": 10.512481341740001,
+      "shortUsd": 64017.752042920336,
+      "netUsd": -64007.23956157859,
+      "totalUsd": 64028.26452426208,
+      "longPct": 0.016418501141408463
     },
     {
       "symbol": "ZRO",
-      "longUsd": 31270.73756687197,
-      "shortUsd": 3022.937286332691,
-      "netUsd": 28247.80028053928,
-      "totalUsd": 34293.67485320466,
-      "longPct": 91.18514624264536
+      "longUsd": 31843.05770868197,
+      "shortUsd": 24067.287701962498,
+      "netUsd": 7775.770006719471,
+      "totalUsd": 55910.34541064447,
+      "longPct": 56.95378462573322
     },
     {
-      "symbol": "AAVE",
-      "longUsd": 11901.962331698984,
-      "shortUsd": 16850.90228545394,
-      "netUsd": -4948.939953754956,
-      "totalUsd": 28752.864617152925,
-      "longPct": 41.39400539798285
+      "symbol": "PLTR",
+      "longUsd": 17881.35408,
+      "shortUsd": 36526.215555,
+      "netUsd": -18644.861475,
+      "totalUsd": 54407.56963500001,
+      "longPct": 32.865563008896196
     },
     {
-      "symbol": "KORU",
-      "longUsd": 13092.142865,
-      "shortUsd": 14358.586504999997,
-      "netUsd": -1266.4436399999977,
-      "totalUsd": 27450.729369999997,
-      "longPct": 47.69324227613411
+      "symbol": "ORCL",
+      "longUsd": 25673.13232,
+      "shortUsd": 28489.7668,
+      "netUsd": -2816.6344800000006,
+      "totalUsd": 54162.89912,
+      "longPct": 47.39984885801659
     },
     {
-      "symbol": "AERO",
-      "longUsd": 12780.864915000002,
-      "shortUsd": 10560.92779,
-      "netUsd": 2219.937125000002,
-      "totalUsd": 23341.792705,
-      "longPct": 54.75528412289532
+      "symbol": "EWZ",
+      "longUsd": 25985.077999999998,
+      "shortUsd": 24769.958800000004,
+      "netUsd": 1215.1191999999937,
+      "totalUsd": 50755.0368,
+      "longPct": 51.19704297012745
     },
     {
-      "symbol": "1000PEPE",
-      "longUsd": 17976.468678954858,
-      "shortUsd": 959.7158077949075,
-      "netUsd": 17016.75287115995,
-      "totalUsd": 18936.184486749764,
-      "longPct": 94.93184168929886
+      "symbol": "WLD",
+      "longUsd": 26697.07112720648,
+      "shortUsd": 18662.61414192349,
+      "netUsd": 8034.456985282992,
+      "totalUsd": 45359.68526912997,
+      "longPct": 58.85638528752196
     },
     {
-      "symbol": "CHIP",
-      "longUsd": 13466.234733164125,
-      "shortUsd": 5347.07234961052,
-      "netUsd": 8119.162383553605,
-      "totalUsd": 18813.307082774645,
-      "longPct": 71.5782433886583
+      "symbol": "MON",
+      "longUsd": 25015.438187704065,
+      "shortUsd": 19674.18926031197,
+      "netUsd": 5341.248927392095,
+      "totalUsd": 44689.627448016035,
+      "longPct": 55.97593807825446
     },
     {
-      "symbol": "QCOM",
-      "longUsd": 17137.594299999997,
-      "shortUsd": 224.03185,
-      "netUsd": 16913.562449999998,
-      "totalUsd": 17361.626149999996,
-      "longPct": 98.7096148248763
+      "symbol": "HIMS",
+      "longUsd": 15934.341099998932,
+      "shortUsd": 28530.78209999809,
+      "netUsd": -12596.440999999159,
+      "totalUsd": 44465.12319999702,
+      "longPct": 35.83559417642634
     },
     {
-      "symbol": "ETHFI",
-      "longUsd": 10959.063474999999,
-      "shortUsd": 1771.530225,
-      "netUsd": 9187.533249999999,
-      "totalUsd": 12730.5937,
-      "longPct": 86.08446497668054
+      "symbol": "TAO",
+      "longUsd": 2262.292294828809,
+      "shortUsd": 29389.473756450807,
+      "netUsd": -27127.181461621996,
+      "totalUsd": 31651.766051279617,
+      "longPct": 7.1474441304906255
+    },
+    {
+      "symbol": "STRK",
+      "longUsd": 21384.716515044634,
+      "shortUsd": 3814.91314809595,
+      "netUsd": 17569.803366948683,
+      "totalUsd": 25199.629663140586,
+      "longPct": 84.86123328361444
     },
     {
       "symbol": "ARM",
-      "longUsd": 3626.4423,
-      "shortUsd": 4509.2970000000005,
-      "netUsd": -882.8547000000003,
-      "totalUsd": 8135.739300000001,
-      "longPct": 44.57421957952856
+      "longUsd": 5900.69475,
+      "shortUsd": 16293.195899999997,
+      "netUsd": -10392.501149999996,
+      "totalUsd": 22193.890649999998,
+      "longPct": 26.587022721948934
+    },
+    {
+      "symbol": "QCOM",
+      "longUsd": 1645.8441999999998,
+      "shortUsd": 19806.033199999998,
+      "netUsd": -18160.189,
+      "totalUsd": 21451.877399999998,
+      "longPct": 7.67226182264122
+    },
+    {
+      "symbol": "CHIP",
+      "longUsd": 19778.83153125616,
+      "shortUsd": 0,
+      "netUsd": 19778.83153125616,
+      "totalUsd": 19778.83153125616,
+      "longPct": 100
+    },
+    {
+      "symbol": "KORU",
+      "longUsd": 14174.504171990204,
+      "shortUsd": 5520.695699476876,
+      "netUsd": 8653.808472513327,
+      "totalUsd": 19695.19987146708,
+      "longPct": 71.96933397220891
+    },
+    {
+      "symbol": "ONDO",
+      "longUsd": 9680.701445935189,
+      "shortUsd": 8400.438251164656,
+      "netUsd": 1280.2631947705322,
+      "totalUsd": 18081.139697099847,
+      "longPct": 53.54032770117881
+    },
+    {
+      "symbol": "AERO",
+      "longUsd": 7673.204165000001,
+      "shortUsd": 9806.555035000001,
+      "netUsd": -2133.35087,
+      "totalUsd": 17479.7592,
+      "longPct": 43.89765372168285
+    },
+    {
+      "symbol": "1000PEPE",
+      "longUsd": 4379.609656568393,
+      "shortUsd": 12920.090640306466,
+      "netUsd": -8540.480983738073,
+      "totalUsd": 17299.700296874857,
+      "longPct": 25.31610132783374
+    },
+    {
+      "symbol": "ETHFI",
+      "longUsd": 7903.514671132361,
+      "shortUsd": 9319.659505327563,
+      "netUsd": -1416.1448341952018,
+      "totalUsd": 17223.174176459925,
+      "longPct": 45.88883901513711
+    },
+    {
+      "symbol": "AAVE",
+      "longUsd": 2093.94436655435,
+      "shortUsd": 7230.9812366014485,
+      "netUsd": -5137.036870047099,
+      "totalUsd": 9324.925603155798,
+      "longPct": 22.4553466233093
     }
   ],
   "atRisk": [
     {
-      "account": "0xa23ee8c408fa242f64214351afd7c5ef532519a6",
-      "symbol": "CL",
-      "side": "long",
-      "notional": 88.76483523679876,
-      "lev": 20,
-      "entry": 91.37661159929702,
-      "mark": 87.10974998704492,
-      "liqPrice": 87.08191085413006,
-      "distPct": 0.03195868765437113
-    },
-    {
-      "account": "0x0ef0cc15a3ad977ab2a615a7231f85709284071f",
+      "account": "0x2121ed5009055d995be9b9023ef2b6ea009dad44",
       "symbol": "HYPE",
       "side": "long",
-      "notional": 14244.22136,
+      "notional": 1.1982591249835166,
       "lev": 20,
-      "entry": 70.1215,
-      "mark": 66.868,
-      "liqPrice": 66.8257895,
-      "distPct": 0.06312511216126687
+      "entry": 62.867864197530864,
+      "mark": 59.91295624917583,
+      "liqPrice": 59.913074580246914,
+      "distPct": 0.00019750497804445715
     },
     {
-      "account": "0x22eab9b8ce61f4bb02d2aca6f7e208ecf161ba37",
-      "symbol": "BTC",
+      "account": "0xbf806124319cb372ccd0de142ca386c042f24073",
+      "symbol": "XAU",
       "side": "long",
-      "notional": 86.9144127393612,
-      "lev": 50,
-      "entry": 60660.257379310344,
-      "mark": 59940.97430300773,
-      "liqPrice": 59902.004162068966,
-      "distPct": 0.06501419336590272
-    },
-    {
-      "account": "0xd6e456e263c94c9476dd24a8c95a4ef57f8db91c",
-      "symbol": "ETH",
-      "side": "short",
-      "notional": 8383.90145853972,
-      "lev": 50,
-      "entry": 1657.2628200000001,
-      "mark": 1676.7802917079441,
-      "liqPrice": 1677.97860525,
-      "distPct": 0.07146514948809422
-    },
-    {
-      "account": "0xfdf6fc0acf485e7f1b8cab508b9afad52868ac22",
-      "symbol": "BTC",
-      "side": "long",
-      "notional": 11839.061716535662,
-      "lev": 50,
-      "entry": 60651.72715389724,
-      "mark": 59940.97430300773,
-      "liqPrice": 59893.58056447353,
-      "distPct": 0.07906734764540109
-    },
-    {
-      "account": "0xfcd8191cbf1f1aa2434b414d430474eb2d5712ca",
-      "symbol": "BTC",
-      "side": "long",
-      "notional": 0.059940974303007724,
-      "lev": 50,
-      "entry": 60643.56861294009,
-      "mark": 59940.97430300773,
-      "liqPrice": 59885.52400527834,
-      "distPct": 0.09250816886806308
-    },
-    {
-      "account": "0x080fc395599cd2322b66f6495c1f06d3f94f347f",
-      "symbol": "SNDK",
-      "side": "long",
-      "notional": 16771.51666230164,
-      "lev": 20,
-      "entry": 93.61538548372194,
-      "mark": 89.13102011671356,
-      "liqPrice": 89.21546236598701,
-      "distPct": 0.09473946238119692
-    },
-    {
-      "account": "0xa23ee8c408fa242f64214351afd7c5ef532519a6",
-      "symbol": "SOL",
-      "side": "short",
-      "notional": 113.34181000460592,
-      "lev": 20,
-      "entry": 69.45405009633912,
-      "mark": 72.79499679165441,
-      "liqPrice": 72.71839045086705,
-      "distPct": 0.10523572245853445
-    },
-    {
-      "account": "0x97a7e83c24fafc337f0ee2e81488f26a4f2b7337",
-      "symbol": "BTC",
-      "side": "long",
-      "notional": 5.994097430300774,
-      "lev": 50,
-      "entry": 60624.53172093024,
-      "mark": 59940.97430300773,
-      "liqPrice": 59866.72507441861,
-      "distPct": 0.12387057343076024
-    },
-    {
-      "account": "0x6336d9fc44a2c6e0b1cfadbd0f82975d9d51965f",
-      "symbol": "HYPE",
-      "side": "long",
-      "notional": 147.1096,
+      "notional": 83.5618232239582,
       "lev": 10,
-      "entry": 73.94046055356806,
-      "mark": 66.868,
-      "liqPrice": 66.76823587987195,
-      "distPct": 0.14919560945152097
+      "entry": 4130.58,
+      "mark": 3747.1669607156146,
+      "liqPrice": 3748.50135,
+      "distPct": 0.03561061725764728
+    },
+    {
+      "account": "0xa17d9b58da383abccfa6c6e7423dd873915c992c",
+      "symbol": "HYPE",
+      "side": "long",
+      "notional": 1797.3886874752748,
+      "lev": 20,
+      "entry": 62.90462491850535,
+      "mark": 59.91295624917583,
+      "liqPrice": 59.948107547335596,
+      "distPct": 0.05867061210195493
+    },
+    {
+      "account": "0x0f0177aa24eb0359f1aa18502d5837a5e2b71d67",
+      "symbol": "ETH",
+      "side": "long",
+      "notional": 1525.7161271454688,
+      "lev": 25,
+      "entry": 1575.9868000000001,
+      "mark": 1525.7161271454688,
+      "liqPrice": 1524.7672290000003,
+      "distPct": 0.062193623609647725
+    },
+    {
+      "account": "0xc28064b875ae25f9a2ca28c08f116a5c26229f69",
+      "symbol": "MU",
+      "side": "short",
+      "notional": 446.1420644271704,
+      "lev": 20,
+      "entry": 702.8113104505022,
+      "mark": 736.3295336312434,
+      "liqPrice": 735.8434420416758,
+      "distPct": 0.06601549542233713
+    },
+    {
+      "account": "0xa5ef8d118712d532a051f4ece1759f635c479bab",
+      "symbol": "NVDA",
+      "side": "long",
+      "notional": 37.90477525248,
+      "lev": 20,
+      "entry": 155.49312500000002,
+      "mark": 148.06552833,
+      "liqPrice": 148.184948125,
+      "distPct": 0.08065334068429679
+    },
+    {
+      "account": "0xc42259cb29af5569725502af852a7e96f9879533",
+      "symbol": "AERO",
+      "side": "long",
+      "notional": 2694.4426550000003,
+      "lev": 3,
+      "entry": 0.530433735963714,
+      "mark": 0.353555,
+      "liqPrice": 0.3538611858236597,
+      "distPct": 0.08660203466496312
+    },
+    {
+      "account": "0x0540ba69b98551eb5290fa38abad3995aa5ca3eb",
+      "symbol": "XAU",
+      "side": "short",
+      "notional": 18735.834803578073,
+      "lev": 25,
+      "entry": 3632.8244000000004,
+      "mark": 3747.1669607156146,
+      "liqPrice": 3750.8911930000004,
+      "distPct": 0.09938794623857913
     },
     {
       "account": "0xa5ef8d118712d532a051f4ece1759f635c479bab",
       "symbol": "SOXL",
       "side": "long",
-      "notional": 9.713769999999768,
+      "notional": 9.687800807919768,
       "lev": 10,
       "entry": 46.17,
-      "mark": 41.689999999999,
+      "mark": 41.578544239999,
       "liqPrice": 41.622255,
-      "distPct": 0.16249700167666567
+      "distPct": 0.10512816357566204
     },
     {
-      "account": "0x2d92799eb6249fccf44f42ee9471279090d4d051",
-      "symbol": "BZ",
-      "side": "short",
-      "notional": 2312.9191963537146,
-      "lev": 20,
-      "entry": 91.57126276747503,
-      "mark": 95.70964149440182,
-      "liqPrice": 95.87511211754635,
-      "distPct": 0.17288814435085673
-    },
-    {
-      "account": "0x2d2b861abb1eb66e1858eb907b453ff3d81ea169",
-      "symbol": "HYPE",
-      "side": "long",
-      "notional": 47.476279999999996,
-      "lev": 20,
-      "entry": 70.289,
-      "mark": 66.868,
-      "liqPrice": 66.985417,
-      "distPct": 0.1755952024884896
-    },
-    {
-      "account": "0x0204b38e69fb4af2785c29f06213dc0d714c27c7",
+      "account": "0x5cd4f5e774a70dfc5f0e75295f8ef69a7b981d14",
       "symbol": "XAU",
-      "side": "long",
-      "notional": 3284.091148223928,
+      "side": "short",
+      "notional": 93679.17401789036,
       "lev": 25,
-      "entry": 3761.3287846953444,
-      "mark": 3631.639000579374,
-      "liqPrice": 3624.980616250138,
-      "distPct": 0.18334378301845994
+      "entry": 3633.1400313599997,
+      "mark": 3747.1669607156146,
+      "liqPrice": 3751.2170823792,
+      "distPct": 0.10808490003369949
     },
     {
-      "account": "0xbebae7cfc138be7547ff7c7eef7dbdb25c64112d",
+      "account": "0x36643c8660badc6f2a0cf22c45caa8dfcd2e36d0",
       "symbol": "BTC",
       "side": "long",
-      "notional": 899.114614545116,
-      "lev": 20,
-      "entry": 62728.64616,
-      "mark": 59940.97430300773,
-      "liqPrice": 60062.6786982,
-      "distPct": 0.20304040200788148
-    },
-    {
-      "account": "0x375e4d9552deab0eec526da8b3c2e351f00a7a1d",
-      "symbol": "ETH",
-      "side": "short",
-      "notional": 1.6767802917079442,
-      "lev": 50,
-      "entry": 1652.3994536423843,
-      "mark": 1676.7802917079441,
-      "liqPrice": 1673.054446812914,
-      "distPct": 0.22220233106598947
+      "notional": 1879.0495283621171,
+      "lev": 25,
+      "entry": 54666.81864293234,
+      "mark": 52831.262922431386,
+      "liqPrice": 52890.14703703704,
+      "distPct": 0.11145695057887739
     },
     {
       "account": "0x05e6ffff89d05b7ed820dfedb665e430252c8132",
-      "symbol": "SPY",
-      "side": "short",
-      "notional": 51280.530565,
-      "lev": 25,
-      "entry": 711.0374085746975,
-      "mark": 738.455,
-      "liqPrice": 736.8125146355302,
-      "distPct": 0.22242186246553258
-    },
-    {
-      "account": "0xbadeb63cda67ab5a88f99d4f91b5e6b53a9d5770",
-      "symbol": "BZ",
-      "side": "short",
-      "notional": 625.3667975244215,
-      "lev": 20,
-      "entry": 91.61906688093052,
-      "mark": 95.70964149440182,
-      "liqPrice": 95.92516302433424,
-      "distPct": 0.22518267393679772
-    },
-    {
-      "account": "0x05e6ffff89d05b7ed820dfedb665e430252c8132",
-      "symbol": "QQQ",
-      "side": "short",
-      "notional": 56187.26028295785,
-      "lev": 25,
-      "entry": 643.2818522741048,
-      "mark": 665.01984011,
-      "liqPrice": 666.600819419041,
-      "distPct": 0.23773415674027396
-    },
-    {
-      "account": "0x668b3cb300b0890102fee88183adfe6ad3de5d8f",
-      "symbol": "SPY",
+      "symbol": "AAVE",
       "side": "long",
-      "notional": 436749.9790625,
-      "lev": 25,
-      "entry": 768.1099758413849,
-      "mark": 738.455,
-      "liqPrice": 740.2659892171347,
-      "distPct": 0.24524029455209148
-    },
-    {
-      "account": "0xbd1c73aa21dd53d417374699aecf69c59f9d6a74",
-      "symbol": "BTC",
-      "side": "short",
-      "notional": 2021.0897715488145,
-      "lev": 50,
-      "entry": 59349.89369476244,
-      "mark": 59940.97430300773,
-      "liqPrice": 60091.767365946966,
-      "distPct": 0.2515692557430941
-    },
-    {
-      "account": "0x961f3700d9219e81f06b895c5870d82169a1aa58",
-      "symbol": "HYPE",
-      "side": "long",
-      "notional": 1337.36,
-      "lev": 20,
-      "entry": 70.346,
-      "mark": 66.868,
-      "liqPrice": 67.039738,
-      "distPct": 0.25683136926482747
-    },
-    {
-      "account": "0xe27a4e8543a81df7dd25d5936fef1feb570fbbff",
-      "symbol": "BTC",
-      "side": "short",
-      "notional": 256.8470748883881,
-      "lev": 50,
-      "entry": 59048.813325554256,
-      "mark": 59940.97430300773,
-      "liqPrice": 59786.92349212368,
-      "distPct": 0.25700418232327815
-    },
-    {
-      "account": "0x30bb342ed9ba2ff524c6d2992455cf75ef9550fd",
-      "symbol": "BZ",
-      "side": "short",
-      "notional": 15914.31205876465,
-      "lev": 15,
-      "entry": 90.21892689909008,
-      "mark": 95.70964149440182,
-      "liqPrice": 95.96286524499882,
-      "distPct": 0.26457496511656353
-    },
-    {
-      "account": "0x70e4b60a7f08bd745353d834cc8993b345efb1a8",
-      "symbol": "QQQ",
-      "side": "long",
-      "notional": 66501.98401100001,
-      "lev": 20,
-      "entry": 695.3600554980134,
-      "mark": 665.01984011,
-      "liqPrice": 663.1996529312303,
-      "distPct": 0.2737041918130846
-    },
-    {
-      "account": "0xe3804a059af24954b20e432e08cb3bc0687cf0b7",
-      "symbol": "BZ",
-      "side": "short",
-      "notional": 3749.8080441091693,
-      "lev": 20,
-      "entry": 91.66744975624697,
-      "mark": 95.70964149440182,
-      "liqPrice": 95.97581989479056,
-      "distPct": 0.2781103306131475
-    },
-    {
-      "account": "0x5d22f00ea4df0a31c11e2bb638ef1ec00f540a8f",
-      "symbol": "MU",
-      "side": "short",
-      "notional": 8.781568185039001,
+      "notional": 219.99423898109208,
       "lev": 10,
-      "entry": 649,
-      "mark": 713.94863293,
-      "liqPrice": 711.953,
-      "distPct": 0.2795205198180862
+      "entry": 97.36451770329211,
+      "mark": 87.89222492252979,
+      "liqPrice": 87.77411270951784,
+      "distPct": 0.134383004999659
     },
     {
-      "account": "0xa9c141f6da361437ebfdcf2ff5e61232151033d4",
-      "symbol": "ETH",
-      "side": "short",
-      "notional": 12743.530216980374,
-      "lev": 50,
-      "entry": 1660.800157894737,
-      "mark": 1676.7802917079441,
-      "liqPrice": 1681.5601598684211,
-      "distPct": 0.28506228180964027
-    },
-    {
-      "account": "0x00bf8e64d1da1042e94263172b0b63e5fcd1f1c8",
-      "symbol": "ETH",
-      "side": "long",
-      "notional": 1980.277524507082,
-      "lev": 50,
-      "entry": 1692.9270533446233,
-      "mark": 1676.7802917079441,
-      "liqPrice": 1671.7654651778157,
-      "distPct": 0.2990747538558181
-    },
-    {
-      "account": "0x2a19d1d29a24c75801f3fc7e597b837d79e1378b",
+      "account": "0x13172716220c8c5c83b19d6f9b3a6138ba62d3dc",
       "symbol": "BTC",
       "side": "long",
-      "notional": 790.561510082369,
-      "lev": 50,
-      "entry": 60505.304587372004,
-      "mark": 59940.97430300773,
-      "liqPrice": 59748.98828002986,
-      "distPct": 0.320291795737858
-    },
-    {
-      "account": "0xeb031c0951439ddf0befff896e6e38e2ba7acd95",
-      "symbol": "SPY",
-      "side": "short",
-      "notional": 3741.4561030000004,
-      "lev": 20,
-      "entry": 703.5357888919591,
-      "mark": 738.455,
-      "liqPrice": 736.0743191282121,
-      "distPct": 0.3223867225203898
-    },
-    {
-      "account": "0x123f1c8d9f49bba27083e3b1510bdb0a2cad4919",
-      "symbol": "XAG",
-      "side": "short",
-      "notional": 124727.36726809332,
-      "lev": 20,
-      "entry": 41.65831697438596,
-      "mark": 43.76398851512047,
-      "liqPrice": 43.616257872182096,
-      "distPct": 0.3375621097408187
-    },
-    {
-      "account": "0x8fe6dca886be19856018582c5fc2efb403c68193",
-      "symbol": "NEAR",
-      "side": "short",
-      "notional": 8.378087789184901,
+      "notional": 403.20819862399634,
       "lev": 5,
-      "entry": 2.58021,
-      "mark": 3.102995477475889,
-      "liqPrice": 3.0923816850000003,
-      "distPct": 0.34204988543916254
+      "entry": 65516.3,
+      "mark": 52831.262922431386,
+      "liqPrice": 52904.41225,
+      "distPct": 0.13845841178549062
     },
     {
       "account": "0x725de92791b363548ec1dbf2d6d5d1e0e6b489a7",
       "symbol": "QQQ",
       "side": "short",
-      "notional": 2660.07936044,
+      "notional": 2646.54,
       "lev": 25,
       "entry": 639.42,
-      "mark": 665.01984011,
+      "mark": 661.635,
       "liqPrice": 662.5989749999999,
-      "distPct": 0.36402900545037936
+      "distPct": 0.14569588972770353
     },
     {
-      "account": "0xddf3d41b1c5581fc7b51cea49874b076d80b85bf",
+      "account": "0xeb031c0951439ddf0befff896e6e38e2ba7acd95",
+      "symbol": "MSFT",
+      "side": "long",
+      "notional": 2438.895601063995,
+      "lev": 20,
+      "entry": 492.8834615384615,
+      "mark": 469.018384819999,
+      "liqPrice": 469.7179388461538,
+      "distPct": 0.14915279417527486
+    },
+    {
+      "account": "0x7adc2aa2a3be3323a78a3f5df078688b719199de",
       "symbol": "QQQ",
       "side": "short",
-      "notional": 71157.12289177,
-      "lev": 20,
-      "entry": 633.2700737850467,
-      "mark": 665.01984011,
-      "liqPrice": 662.558814697605,
-      "distPct": 0.3700679684966842
+      "notional": 93952.17,
+      "lev": 25,
+      "entry": 637.1000552676056,
+      "mark": 661.635,
+      "liqPrice": 660.1949322710562,
+      "distPct": 0.21765289456327813
     },
     {
-      "account": "0x8a0e688dd33dc3838e56b066dc6baedbd0a107cd",
+      "account": "0x6f277a0c36184ad4d1c26fdf8c97637c38733b29",
+      "symbol": "ZRO",
+      "side": "long",
+      "notional": 23.08648447445114,
+      "lev": 5,
+      "entry": 1.15994,
+      "mark": 0.9309066320343201,
+      "liqPrice": 0.928821955,
+      "distPct": 0.22394050730570803
+    },
+    {
+      "account": "0xa44e16847439fd95d591a4064262e85dee18516b",
+      "symbol": "GOOGL",
+      "side": "short",
+      "notional": 2098.8287100000002,
+      "lev": 20,
+      "entry": 274.88,
+      "mark": 288.475,
+      "liqPrice": 287.79936,
+      "distPct": 0.23421093682296348
+    },
+    {
+      "account": "0x0540ba69b98551eb5290fa38abad3995aa5ca3eb",
+      "symbol": "AMZN",
+      "side": "short",
+      "notional": 12953.326323312705,
+      "lev": 20,
+      "entry": 246.84,
+      "mark": 259.0665264662541,
+      "liqPrice": 258.44148,
+      "distPct": 0.24126870992556543
+    },
+    {
+      "account": "0xfcb70cc652cc39db5abc1f2270418156f52f95e3",
+      "symbol": "SPY",
+      "side": "long",
+      "notional": 30.590286000000003,
+      "lev": 25,
+      "entry": 763.07,
+      "mark": 733.58,
+      "liqPrice": 735.4087125000001,
+      "distPct": 0.2492860356062122
+    },
+    {
+      "account": "0xaeda325c9cfee34f501556b7679a4b56f5d2a054",
+      "symbol": "XAU",
+      "side": "short",
+      "notional": 157.3810123500558,
+      "lev": 25,
+      "entry": 3618.2799999999997,
+      "mark": 3747.1669607156146,
+      "liqPrice": 3735.8740999999995,
+      "distPct": 0.30137063103957223
+    },
+    {
+      "account": "0xe17934fd871bc3a7365dbf76df854c0cc777b3a2",
+      "symbol": "BZ",
+      "side": "long",
+      "notional": 149926.7117991042,
+      "lev": 20,
+      "entry": 98.00891814939676,
+      "mark": 93.70419487444013,
+      "liqPrice": 93.40249899637512,
+      "distPct": 0.3219662454485404
+    },
+    {
+      "account": "0x529a204dc174cfac439356d6d43f7fda23b8a697",
+      "symbol": "QQQ",
+      "side": "long",
+      "notional": 330.8175,
+      "lev": 25,
+      "entry": 688.74,
+      "mark": 661.635,
+      "liqPrice": 663.773175,
+      "distPct": 0.3231653404067268
+    },
+    {
+      "account": "0xe745cdb9b00914db723730b90d5ef1f8ec84a45e",
+      "symbol": "ETH",
+      "side": "long",
+      "notional": 22206.798230602297,
+      "lev": 10,
+      "entry": 1675.5192586865294,
+      "mark": 1525.7161271454688,
+      "liqPrice": 1520.5337272580255,
+      "distPct": 0.3396699946496167
+    },
+    {
+      "account": "0xbb8e6365b0599c444ef002f9960829be60b9a255",
+      "symbol": "XAU",
+      "side": "short",
+      "notional": 206.46889953543038,
+      "lev": 25,
+      "entry": 3641.77,
+      "mark": 3747.1669607156146,
+      "liqPrice": 3760.127525,
+      "distPct": 0.3458763492596067
+    },
+    {
+      "account": "0x053989ee844ba92d34449e6aedf67c2dc539c65d",
+      "symbol": "ETH",
+      "side": "long",
+      "notional": 3274.186808854176,
+      "lev": 10,
+      "entry": 1675.4065097856476,
+      "mark": 1525.7161271454688,
+      "liqPrice": 1520.4314076304752,
+      "distPct": 0.34637632918523714
+    },
+    {
+      "account": "0x6336d9fc44a2c6e0b1cfadbd0f82975d9d51965f",
       "symbol": "XAU",
       "side": "long",
-      "notional": 2719.3712836338354,
-      "lev": 10,
-      "entry": 4003.2101027625786,
-      "mark": 3631.639000579374,
-      "liqPrice": 3617.9011303716807,
-      "distPct": 0.3782829241976372
+      "notional": 209.84134980007443,
+      "lev": 20,
+      "entry": 3899.9109795062805,
+      "mark": 3747.1669607156146,
+      "liqPrice": 3734.1647628772635,
+      "distPct": 0.34698741675145434
     },
     {
-      "account": "0x2f91854eee88eced9c0ae197820aede8089fb693",
+      "account": "0x6f0a0546f48fbd96878836544f7e6560bb288fb2",
+      "symbol": "XAU",
+      "side": "short",
+      "notional": 762.5484765056275,
+      "lev": 30,
+      "entry": 3665.6,
+      "mark": 3747.1669607156146,
+      "liqPrice": 3760.2946666666667,
+      "distPct": 0.35033683016208755
+    },
+    {
+      "account": "0x20c4e52d811f119ebdad5e9b9212aada0b223890",
       "symbol": "BTC",
       "side": "long",
-      "notional": 8599.13217350949,
-      "lev": 50,
-      "entry": 60930.99144768908,
-      "mark": 59940.97430300773,
-      "liqPrice": 60169.354054592965,
-      "distPct": 0.3810077400990379
+      "notional": 202.97771214798138,
+      "lev": 18,
+      "entry": 55699.2,
+      "mark": 52831.262922431386,
+      "liqPrice": 53022.544,
+      "distPct": 0.36206039187338934
     },
     {
-      "account": "0x2d2b861abb1eb66e1858eb907b453ff3d81ea169",
-      "symbol": "BZ",
+      "account": "0xe4dbe9ca4b9b8f457f5abe7a43617ba641aadd76",
+      "symbol": "BTC",
+      "side": "long",
+      "notional": 6750.091969810291,
+      "lev": 30,
+      "entry": 54030.76743994928,
+      "mark": 52831.262922431386,
+      "liqPrice": 52634.97261441726,
+      "distPct": 0.37154195670530504
+    },
+    {
+      "account": "0x85b9899118fac92ca10a429361a13161af63f34e",
+      "symbol": "XAU",
       "side": "short",
-      "notional": 2173.087410130393,
-      "lev": 20,
-      "entry": 91.76510262056816,
-      "mark": 95.70964149440182,
-      "liqPrice": 96.07806244373485,
-      "distPct": 0.38493608750439007
+      "notional": 14988.667842862458,
+      "lev": 25,
+      "entry": 3615.31,
+      "mark": 3747.1669607156146,
+      "liqPrice": 3732.807575,
+      "distPct": 0.3832064561348623
     },
     {
-      "account": "0xca0546e94ec89b6a0bb6e3ad8b88d2608a740a4b",
-      "symbol": "ETH",
+      "account": "0xbac9a7e42abd27be935d7101fa0f81f1b5e83e57",
+      "symbol": "INTC",
       "side": "short",
-      "notional": 82.16223429368927,
-      "lev": 50,
-      "entry": 1662.51,
-      "mark": 1676.7802917079441,
-      "liqPrice": 1683.291375,
-      "distPct": 0.3883086725347783
+      "notional": 1094.0808786647747,
+      "lev": 10,
+      "entry": 55.005,
+      "mark": 60.18708761496175,
+      "liqPrice": 60.42299250000001,
+      "distPct": 0.39195265028842546
     },
     {
-      "account": "0x99152a738a204af23529eef59529554f79731246",
+      "account": "0x6be3509763cb0b9f8c248046593f941b5b7af2e1",
+      "symbol": "XAU",
+      "side": "short",
+      "notional": 5741.409217208465,
+      "lev": 25,
+      "entry": 3614.8544680851064,
+      "mark": 3747.1669607156146,
+      "liqPrice": 3732.3372382978723,
+      "distPct": 0.3957582507855516
+    },
+    {
+      "account": "0x8da8a93a0f52e0f4437b0b2d5b265d9021519b74",
       "symbol": "ETH",
       "side": "long",
-      "notional": 1676.7802917079441,
-      "lev": 50,
-      "entry": 1691.4,
-      "mark": 1676.7802917079441,
-      "liqPrice": 1670.2575000000002,
-      "distPct": 0.38900694027718624
+      "notional": 3222.3124605312305,
+      "lev": 10,
+      "entry": 1674.4527982954546,
+      "mark": 1525.7161271454688,
+      "liqPrice": 1519.565914453125,
+      "distPct": 0.40310334163213357
+    },
+    {
+      "account": "0x05e6ffff89d05b7ed820dfedb665e430252c8132",
+      "symbol": "SPY",
+      "side": "short",
+      "notional": 50941.99594,
+      "lev": 25,
+      "entry": 711.0374085746975,
+      "mark": 733.58,
+      "liqPrice": 736.8125146355302,
+      "distPct": 0.4406492319215561
+    },
+    {
+      "account": "0x0084e80c2270ea36bbf98e29dde1b07a149198d7",
+      "symbol": "BNB",
+      "side": "long",
+      "notional": 119.13106288713232,
+      "lev": 10,
+      "entry": 566.11,
+      "mark": 513.4959607203979,
+      "liqPrice": 511.19733,
+      "distPct": 0.44764338889307703
+    },
+    {
+      "account": "0xbe065ebba26a54809c2a692b9056b6be1cf19081",
+      "symbol": "HYPE",
+      "side": "long",
+      "notional": 2995.6478124587916,
+      "lev": 20,
+      "entry": 63.15,
+      "mark": 59.91295624917583,
+      "liqPrice": 60.18194999999999,
+      "distPct": 0.44897425809774805
+    },
+    {
+      "account": "0xa2c3edcf623cb932aaaa4dcd6bb99ceb887a49f0",
+      "symbol": "BZ",
+      "side": "short",
+      "notional": 23426.048718610033,
+      "lev": 20,
+      "entry": 89.0848,
+      "mark": 93.70419487444013,
+      "liqPrice": 93.2717856,
+      "distPct": 0.4614620242130502
+    },
+    {
+      "account": "0x2c20d3f9b72776c9795f7881feaf80da21583d54",
+      "symbol": "HYPE",
+      "side": "long",
+      "notional": 706.373754177783,
+      "lev": 8,
+      "entry": 67.91742154368109,
+      "mark": 59.91295624917583,
+      "liqPrice": 59.63149611535199,
+      "distPct": 0.46978174913161047
+    },
+    {
+      "account": "0x45e6215c73bded9a0d766d1fd1bb83c39687f862",
+      "symbol": "NVDA",
+      "side": "long",
+      "notional": 100.83262479273002,
+      "lev": 20,
+      "entry": 156.1,
+      "mark": 148.06552833,
+      "liqPrice": 148.7633,
+      "distPct": 0.4712586905743696
     }
   ],
   "liqMap": [
     {
-      "symbol": "BTC",
-      "mark": 59940.97430300773,
-      "count": 321,
-      "total": 8832585.844592752,
-      "bins": [
-        {
-          "price": 2108.593968344021,
-          "longUsd": 234.0695046532452,
-          "shortUsd": 0
-        },
-        {
-          "price": 5366.03668416139,
-          "longUsd": 0,
-          "shortUsd": 0
-        },
-        {
-          "price": 8623.47939997876,
-          "longUsd": 0,
-          "shortUsd": 0
-        },
-        {
-          "price": 11880.922115796127,
-          "longUsd": 0,
-          "shortUsd": 0
-        },
-        {
-          "price": 15138.364831613499,
-          "longUsd": 0,
-          "shortUsd": 0
-        },
-        {
-          "price": 18395.807547430868,
-          "longUsd": 0,
-          "shortUsd": 0
-        },
-        {
-          "price": 21653.25026324824,
-          "longUsd": 0,
-          "shortUsd": 0
-        },
-        {
-          "price": 24910.692979065607,
-          "longUsd": 0,
-          "shortUsd": 0
-        },
-        {
-          "price": 28168.135694882978,
-          "longUsd": 0,
-          "shortUsd": 0
-        },
-        {
-          "price": 31425.578410700346,
-          "longUsd": 0,
-          "shortUsd": 0
-        },
-        {
-          "price": 34683.02112651771,
-          "longUsd": 1073.7826136640804,
-          "shortUsd": 0
-        },
-        {
-          "price": 37940.463842335084,
-          "longUsd": 1066.1701099275983,
-          "shortUsd": 0
-        },
-        {
-          "price": 41197.90655815245,
-          "longUsd": 1945.743966849934,
-          "shortUsd": 0
-        },
-        {
-          "price": 44455.34927396982,
-          "longUsd": 1261.0981583609796,
-          "shortUsd": 0
-        },
-        {
-          "price": 47712.79198978719,
-          "longUsd": 92495.87650256009,
-          "shortUsd": 0
-        },
-        {
-          "price": 50970.23470560456,
-          "longUsd": 77399.26259655315,
-          "shortUsd": 0
-        },
-        {
-          "price": 54227.677421421926,
-          "longUsd": 147693.60162702223,
-          "shortUsd": 0
-        },
-        {
-          "price": 57485.1201372393,
-          "longUsd": 1077375.116017957,
-          "shortUsd": 0
-        },
-        {
-          "price": 60742.56285305667,
-          "longUsd": 888545.4623101638,
-          "shortUsd": 3528316.060068447
-        },
-        {
-          "price": 64000.00556887404,
-          "longUsd": 471419.69871204253,
-          "shortUsd": 207435.5119543697
-        },
-        {
-          "price": 67257.44828469142,
-          "longUsd": 316697.17867435253,
-          "shortUsd": 1283399.0180274907
-        },
-        {
-          "price": 70514.89100050878,
-          "longUsd": 149971.1788276136,
-          "shortUsd": 5141.437070840489
-        },
-        {
-          "price": 73772.33371632615,
-          "longUsd": 29585.306450632736,
-          "shortUsd": 7.192916916360928
-        },
-        {
-          "price": 77029.77643214352,
-          "longUsd": 1757.4094255898835,
-          "shortUsd": 4040.081608997024
-        },
-        {
-          "price": 80287.21914796089,
-          "longUsd": 290.1742566008604,
-          "shortUsd": 26789.959114011974
-        },
-        {
-          "price": 83544.66186377827,
-          "longUsd": 4479.209186740859,
-          "shortUsd": 514166.2448903867
-        }
-      ]
-    },
-    {
       "symbol": "SPY",
-      "mark": 738.455,
-      "count": 129,
-      "total": 6646612.066191002,
+      "mark": 733.58,
+      "count": 117,
+      "total": 5221572.263128003,
       "bins": [
         {
-          "price": 20.504920816998055,
-          "longUsd": 3896.974726,
+          "price": 19.709909855769254,
+          "longUsd": 3871.248376,
           "shortUsd": 0
         },
         {
-          "price": 55.887062450994115,
+          "price": 53.502029567307716,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 91.26920408499018,
+          "price": 87.29414927884619,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 126.65134571898625,
+          "price": 121.08626899038464,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 162.03348735298232,
+          "price": 154.87838870192311,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 197.4156289869784,
+          "price": 188.67050841346156,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 232.79777062097443,
+          "price": 222.46262812500004,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 268.1799122549705,
+          "price": 256.25474783653846,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 303.56205388896655,
+          "price": 290.04686754807693,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 338.9441955229626,
+          "price": 323.8389872596154,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 374.3263371569587,
+          "price": 357.6311069711538,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 409.70847879095476,
+          "price": 391.4232266826923,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 445.09062042495077,
+          "price": 425.2153463942308,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 480.47276205894684,
-          "longUsd": 24.073632999999997,
-          "shortUsd": 0
-        },
-        {
-          "price": 515.8549036929429,
+          "price": 459.00746610576925,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 551.237045326939,
-          "longUsd": 12965.1282805,
+          "price": 492.7995858173077,
+          "longUsd": 22.887696000000002,
           "shortUsd": 0
         },
         {
-          "price": 586.619186960935,
-          "longUsd": 1542.632495,
-          "shortUsd": 0
-        },
-        {
-          "price": 622.0013285949311,
-          "longUsd": 32050.423910000005,
-          "shortUsd": 0
-        },
-        {
-          "price": 657.3834702289272,
-          "longUsd": 147155.39858850001,
-          "shortUsd": 0
-        },
-        {
-          "price": 692.7656118629233,
-          "longUsd": 1581156.3631309997,
-          "shortUsd": 0
-        },
-        {
-          "price": 728.1477534969193,
-          "longUsd": 1651752.0703669998,
-          "shortUsd": 750543.212968
-        },
-        {
-          "price": 763.5298951309154,
-          "longUsd": 0,
-          "shortUsd": 1753946.2670530004
-        },
-        {
-          "price": 798.9120367649115,
-          "longUsd": 0,
-          "shortUsd": 696922.2969715
-        },
-        {
-          "price": 834.2941783989075,
+          "price": 526.5917055288462,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 869.6763200329035,
+          "price": 560.3838252403846,
+          "longUsd": 11868.444104,
+          "shortUsd": 0
+        },
+        {
+          "price": 594.175944951923,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 905.0584616668996,
+          "price": 627.9680646634615,
+          "longUsd": 27742.601798000003,
+          "shortUsd": 0
+        },
+        {
+          "price": 661.760184375,
+          "longUsd": 360568.21458800003,
+          "shortUsd": 0
+        },
+        {
+          "price": 695.5523040865385,
+          "longUsd": 1313277.8770540003,
+          "shortUsd": 0
+        },
+        {
+          "price": 729.344423798077,
+          "longUsd": 656442.96263,
+          "shortUsd": 487704.377524
+        },
+        {
+          "price": 763.1365435096154,
           "longUsd": 0,
-          "shortUsd": 14657.224067500001
+          "shortUsd": 2132694.6597180003
+        },
+        {
+          "price": 796.9286632211539,
+          "longUsd": 0,
+          "shortUsd": 211936.91056599998
+        },
+        {
+          "price": 830.7207829326923,
+          "longUsd": 0,
+          "shortUsd": 14118.84747
+        },
+        {
+          "price": 864.5129026442307,
+          "longUsd": 0,
+          "shortUsd": 1323.231604
         }
       ]
     },
     {
-      "symbol": "ETH",
-      "mark": 1676.7802917079441,
-      "count": 142,
-      "total": 6170452.54344802,
+      "symbol": "BTC",
+      "mark": 52831.262922431386,
+      "count": 260,
+      "total": 3787366.8895768425,
       "bins": [
         {
-          "price": 884.922397687356,
-          "longUsd": 4191.95072926986,
+          "price": 2430.0191751613356,
+          "longUsd": 46.91416147511907,
           "shortUsd": 0
         },
         {
-          "price": 955.8246273549561,
+          "price": 6276.9051454164455,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 1026.7268570225563,
+          "price": 10123.791115671556,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 1097.6290866901563,
-          "longUsd": 942.3505239398647,
-          "shortUsd": 0
-        },
-        {
-          "price": 1168.5313163577564,
+          "price": 13970.677085926667,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 1239.4335460253565,
-          "longUsd": 90.54613575222898,
-          "shortUsd": 0
-        },
-        {
-          "price": 1310.3357756929565,
-          "longUsd": 3693.9469826326012,
-          "shortUsd": 0
-        },
-        {
-          "price": 1381.2380053605566,
-          "longUsd": 236.42602113082012,
-          "shortUsd": 0
-        },
-        {
-          "price": 1452.140235028157,
-          "longUsd": 1242.4941961555865,
-          "shortUsd": 0
-        },
-        {
-          "price": 1523.0424646957567,
-          "longUsd": 6923.425824462101,
-          "shortUsd": 0
-        },
-        {
-          "price": 1593.944694363357,
-          "longUsd": 507514.44445182686,
-          "shortUsd": 30.18204525074299
-        },
-        {
-          "price": 1664.846924030957,
-          "longUsd": 542503.8187988964,
-          "shortUsd": 735398.9467766866
-        },
-        {
-          "price": 1735.7491536985572,
-          "longUsd": 38119.9231516884,
-          "shortUsd": 497730.4314497111
-        },
-        {
-          "price": 1806.6513833661572,
-          "longUsd": 67150.02034202803,
-          "shortUsd": 81811.7872127223
-        },
-        {
-          "price": 1877.5536130337573,
-          "longUsd": 6718.858628873732,
-          "shortUsd": 2262223.1002168977
-        },
-        {
-          "price": 1948.4558427013574,
-          "longUsd": 660218.8256176693,
-          "shortUsd": 132943.52542806434
-        },
-        {
-          "price": 2019.3580723689577,
+          "price": 17817.563056181778,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 2090.2603020365577,
-          "longUsd": 9576.09224594407,
-          "shortUsd": 201.2136350049533
-        },
-        {
-          "price": 2161.162531704158,
-          "longUsd": 10213.268756793088,
-          "shortUsd": 0
-        },
-        {
-          "price": 2232.064761371758,
-          "longUsd": 291545.14287984365,
-          "shortUsd": 64936.67035697355
-        },
-        {
-          "price": 2302.9669910393577,
-          "longUsd": 2850.526495903505,
-          "shortUsd": 8383.90145853972
-        },
-        {
-          "price": 2373.869220706958,
-          "longUsd": 1760.6193062933414,
-          "shortUsd": 3650.350695048194
-        },
-        {
-          "price": 2444.7714503745583,
-          "longUsd": 209149.836125607,
-          "shortUsd": 5444.505607175694
-        },
-        {
-          "price": 2515.673680042158,
-          "longUsd": 6774.1923785000945,
-          "shortUsd": 0
-        },
-        {
-          "price": 2586.5759097097584,
+          "price": 21664.44902643689,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 2657.4781393773583,
-          "longUsd": 6281.218972737958,
+          "price": 25511.334996692,
+          "longUsd": 3805.488699565655,
           "shortUsd": 0
+        },
+        {
+          "price": 29358.22096694711,
+          "longUsd": 0,
+          "shortUsd": 0
+        },
+        {
+          "price": 33205.10693720222,
+          "longUsd": 0,
+          "shortUsd": 0
+        },
+        {
+          "price": 37051.99290745733,
+          "longUsd": 8849.817683399404,
+          "shortUsd": 0
+        },
+        {
+          "price": 40898.87887771244,
+          "longUsd": 7425.592497536498,
+          "shortUsd": 0
+        },
+        {
+          "price": 44745.76484796755,
+          "longUsd": 11232.084991097681,
+          "shortUsd": 0
+        },
+        {
+          "price": 48592.65081822266,
+          "longUsd": 171240.91588521836,
+          "shortUsd": 0
+        },
+        {
+          "price": 52439.53678847777,
+          "longUsd": 371774.17832904187,
+          "shortUsd": 853699.4266008361
+        },
+        {
+          "price": 56286.42275873288,
+          "longUsd": 644006.3326227845,
+          "shortUsd": 101827.02898795718
+        },
+        {
+          "price": 60133.30872898799,
+          "longUsd": 179079.0677149162,
+          "shortUsd": 272942.417792472
+        },
+        {
+          "price": 63980.194699243104,
+          "longUsd": 174823.19249893678,
+          "shortUsd": 195073.41557710478
+        },
+        {
+          "price": 67827.08066949822,
+          "longUsd": 15474.805222609375,
+          "shortUsd": 757697.09718134
+        },
+        {
+          "price": 71673.96663975333,
+          "longUsd": 7158.9002823040655,
+          "shortUsd": 351.486392222936
+        },
+        {
+          "price": 75520.85261000843,
+          "longUsd": 4009.5230369720853,
+          "shortUsd": 3476.9839067139765
+        },
+        {
+          "price": 79367.73858026354,
+          "longUsd": 55.155838491018365,
+          "shortUsd": 2385.331520947777
+        },
+        {
+          "price": 83214.62455051865,
+          "longUsd": 0,
+          "shortUsd": 0.052831262922431385
+        },
+        {
+          "price": 87061.51052077377,
+          "longUsd": 0,
+          "shortUsd": 0
+        },
+        {
+          "price": 90908.39649102888,
+          "longUsd": 0,
+          "shortUsd": 0
+        },
+        {
+          "price": 94755.28246128399,
+          "longUsd": 0,
+          "shortUsd": 0
+        },
+        {
+          "price": 98602.1684315391,
+          "longUsd": 0,
+          "shortUsd": 931.6793216370776
         }
       ]
     },
     {
       "symbol": "QQQ",
-      "mark": 665.01984011,
-      "count": 107,
-      "total": 4736144.48197991,
+      "mark": 661.635,
+      "count": 92,
+      "total": 3424851.2225654996,
       "bins": [
         {
-          "price": 18.235236627840507,
-          "longUsd": 106.4031744176,
+          "price": 545.3462381901643,
+          "longUsd": 793.962,
           "shortUsd": 0
         },
         {
-          "price": 50.016859883521484,
+          "price": 558.8869618559095,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 81.79848313920246,
+          "price": 572.4276855216547,
+          "longUsd": 49953.4425,
+          "shortUsd": 0
+        },
+        {
+          "price": 585.9684091873999,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 113.58010639488343,
+          "price": 599.509132853145,
+          "longUsd": 267962.175,
+          "shortUsd": 0
+        },
+        {
+          "price": 613.0498565188902,
+          "longUsd": 45652.815,
+          "shortUsd": 0
+        },
+        {
+          "price": 626.5905801846354,
+          "longUsd": 372153.0804615,
+          "shortUsd": 0
+        },
+        {
+          "price": 640.1313038503806,
+          "longUsd": 742389.8674725001,
+          "shortUsd": 208415.025
+        },
+        {
+          "price": 653.6720275161258,
+          "longUsd": 0,
+          "shortUsd": 203121.945
+        },
+        {
+          "price": 667.212751181871,
+          "longUsd": 330.8175,
+          "shortUsd": 58680.143496
+        },
+        {
+          "price": 680.7534748476162,
+          "longUsd": 198.55666349999998,
+          "shortUsd": 320620.97685150005
+        },
+        {
+          "price": 694.2941985133614,
+          "longUsd": 661.635,
+          "shortUsd": 402754.89015449997
+        },
+        {
+          "price": 707.8349221791066,
+          "longUsd": 0,
+          "shortUsd": 263831.587695
+        },
+        {
+          "price": 721.3756458448518,
+          "longUsd": 86476.09148100001,
+          "shortUsd": 0
+        },
+        {
+          "price": 734.916369510597,
+          "longUsd": 0,
+          "shortUsd": 392971.75655399996
+        },
+        {
+          "price": 748.4570931763421,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 145.36172965056443,
+          "price": 761.9978168420873,
+          "longUsd": 0,
+          "shortUsd": 6881.004
+        },
+        {
+          "price": 775.5385405078325,
+          "longUsd": 0,
+          "shortUsd": 501.651657
+        },
+        {
+          "price": 789.0792641735777,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 177.1433529062454,
+          "price": 802.6199878393229,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 208.92497616192637,
+          "price": 816.1607115050681,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 240.70659941760735,
+          "price": 829.7014351708133,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 272.4882226732883,
+          "price": 843.2421588365585,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 304.2698459289693,
+          "price": 856.7828825023037,
+          "longUsd": 0,
+          "shortUsd": 477.03883499999995
+        },
+        {
+          "price": 870.3236061680489,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 336.0514691846503,
+          "price": 883.864329833794,
           "longUsd": 0,
-          "shortUsd": 0
-        },
-        {
-          "price": 367.83309244033126,
-          "longUsd": 0,
-          "shortUsd": 0
-        },
-        {
-          "price": 399.6147156960122,
-          "longUsd": 0,
-          "shortUsd": 0
-        },
-        {
-          "price": 431.39633895169317,
-          "longUsd": 0,
-          "shortUsd": 0
-        },
-        {
-          "price": 463.17796220737415,
-          "longUsd": 0,
-          "shortUsd": 0
-        },
-        {
-          "price": 494.95958546305513,
-          "longUsd": 218.79152739619002,
-          "shortUsd": 0
-        },
-        {
-          "price": 526.7412087187361,
-          "longUsd": 3325.09920055,
-          "shortUsd": 0
-        },
-        {
-          "price": 558.522831974417,
-          "longUsd": 665.01984011,
-          "shortUsd": 0
-        },
-        {
-          "price": 590.304455230098,
-          "longUsd": 140048.12417638118,
-          "shortUsd": 0
-        },
-        {
-          "price": 622.086078485779,
-          "longUsd": 539681.8217928838,
-          "shortUsd": 0
-        },
-        {
-          "price": 653.86770174146,
-          "longUsd": 738933.7362469619,
-          "shortUsd": 836569.6881044558
-        },
-        {
-          "price": 685.649324997141,
-          "longUsd": 882553.6154825899,
-          "shortUsd": 790952.8516780625
-        },
-        {
-          "price": 717.430948252822,
-          "longUsd": 86918.49211428108,
-          "shortUsd": 43266.656311444676
-        },
-        {
-          "price": 749.212571508503,
-          "longUsd": 0,
-          "shortUsd": 671697.5038304965
-        },
-        {
-          "price": 780.9941947641839,
-          "longUsd": 0,
-          "shortUsd": 504.218042771402
-        },
-        {
-          "price": 812.7758180198649,
-          "longUsd": 0,
-          "shortUsd": 702.460457108193
+          "shortUsd": 22.760244
         }
       ]
     },
     {
       "symbol": "XAU",
-      "mark": 3631.639000579374,
+      "mark": 3747.1669607156146,
       "count": 154,
-      "total": 2320545.051754111,
+      "total": 2897293.755924078,
       "bins": [
         {
-          "price": 2023.6114808377938,
-          "longUsd": 951.1262542517381,
+          "price": 148.7099826923075,
+          "longUsd": 32.60035255822584,
           "shortUsd": 0
         },
         {
-          "price": 2227.0977418833704,
+          "price": 384.1247480769229,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 2430.584002928947,
-          "longUsd": 7.263278001158748,
-          "shortUsd": 0
-        },
-        {
-          "price": 2634.070263974524,
+          "price": 619.5395134615383,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 2837.5565250201007,
-          "longUsd": 2744.4295927378334,
-          "shortUsd": 0
-        },
-        {
-          "price": 3041.0427860656773,
-          "longUsd": 738.6753727178448,
-          "shortUsd": 0
-        },
-        {
-          "price": 3244.529047111254,
-          "longUsd": 95871.63797629489,
-          "shortUsd": 0
-        },
-        {
-          "price": 3448.0153081568305,
-          "longUsd": 832394.9014223962,
-          "shortUsd": 0
-        },
-        {
-          "price": 3651.501569202407,
-          "longUsd": 28125.954567787085,
-          "shortUsd": 230442.02114276358
-        },
-        {
-          "price": 3854.9878302479838,
-          "longUsd": 160566.01829651595,
-          "shortUsd": 732538.9922985659
-        },
-        {
-          "price": 4058.4740912935604,
-          "longUsd": 140728.55341975117,
-          "shortUsd": 85161.2082357862
-        },
-        {
-          "price": 4261.960352339137,
-          "longUsd": 151.80251022421783,
-          "shortUsd": 1422.8761604269987
-        },
-        {
-          "price": 4465.4466133847145,
-          "longUsd": 0,
-          "shortUsd": 980.5425301564311
-        },
-        {
-          "price": 4668.932874430291,
-          "longUsd": 0,
-          "shortUsd": 940.9576650501158
-        },
-        {
-          "price": 4872.419135475868,
-          "longUsd": 0,
-          "shortUsd": 6532.2290703421195
-        },
-        {
-          "price": 5075.905396521444,
+          "price": 854.9542788461538,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 5279.391657567021,
+          "price": 1090.369044230769,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 5482.877918612598,
-          "longUsd": 0,
-          "shortUsd": 45.03232360718424
-        },
-        {
-          "price": 5686.364179658174,
+          "price": 1325.7838096153846,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 5889.850440703751,
+          "price": 1561.198575,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 6093.336701749327,
+          "price": 1796.6133403846154,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 6296.822962794904,
+          "price": 2032.0281057692307,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 6500.309223840481,
+          "price": 2267.442871153846,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 6703.795484886057,
+          "price": 2502.8576365384615,
+          "longUsd": 374.7166960715615,
+          "shortUsd": 0
+        },
+        {
+          "price": 2738.272401923077,
+          "longUsd": 810.886930298859,
+          "shortUsd": 0
+        },
+        {
+          "price": 2973.6871673076926,
+          "longUsd": 4328.727273018678,
+          "shortUsd": 0
+        },
+        {
+          "price": 3209.101932692308,
+          "longUsd": 61609.42030130185,
+          "shortUsd": 0
+        },
+        {
+          "price": 3444.516698076923,
+          "longUsd": 534465.9179407896,
+          "shortUsd": 0
+        },
+        {
+          "price": 3679.9314634615384,
+          "longUsd": 428407.228434783,
+          "shortUsd": 1205465.8595623896
+        },
+        {
+          "price": 3915.346228846154,
+          "longUsd": 135928.10678326286,
+          "shortUsd": 359104.87436313194
+        },
+        {
+          "price": 4150.760994230769,
+          "longUsd": 49814.83757575338,
+          "shortUsd": 88780.8773668429
+        },
+        {
+          "price": 4386.175759615385,
+          "longUsd": 7494.333921431229,
+          "shortUsd": 2932.53286345604
+        },
+        {
+          "price": 4621.5905250000005,
+          "longUsd": 0,
+          "shortUsd": 17351.631328289724
+        },
+        {
+          "price": 4857.005290384615,
+          "longUsd": 0,
+          "shortUsd": 307.2676907786804
+        },
+        {
+          "price": 5092.420055769231,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 6907.281745931634,
+          "price": 5327.834821153847,
+          "longUsd": 0,
+          "shortUsd": 46.46487031287362
+        },
+        {
+          "price": 5563.249586538462,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 7110.7680069772105,
+          "price": 5798.664351923077,
           "longUsd": 0,
-          "shortUsd": 200.8296367320394
+          "shortUsd": 0
+        },
+        {
+          "price": 6034.079117307692,
+          "longUsd": 0,
+          "shortUsd": 37.471669607156144
+        }
+      ]
+    },
+    {
+      "symbol": "ETH",
+      "mark": 1525.7161271454688,
+      "count": 108,
+      "total": 1475079.1346016375,
+      "bins": [
+        {
+          "price": 58.721966286057594,
+          "longUsd": 73.2343741029825,
+          "shortUsd": 0
+        },
+        {
+          "price": 146.652817608173,
+          "longUsd": 0,
+          "shortUsd": 0
+        },
+        {
+          "price": 234.58366893028835,
+          "longUsd": 0,
+          "shortUsd": 0
+        },
+        {
+          "price": 322.51452025240377,
+          "longUsd": 0,
+          "shortUsd": 0
+        },
+        {
+          "price": 410.44537157451913,
+          "longUsd": 0,
+          "shortUsd": 0
+        },
+        {
+          "price": 498.37622289663454,
+          "longUsd": 0,
+          "shortUsd": 0
+        },
+        {
+          "price": 586.30707421875,
+          "longUsd": 0,
+          "shortUsd": 0
+        },
+        {
+          "price": 674.2379255408654,
+          "longUsd": 0,
+          "shortUsd": 0
+        },
+        {
+          "price": 762.1687768629807,
+          "longUsd": 0,
+          "shortUsd": 0
+        },
+        {
+          "price": 850.0996281850961,
+          "longUsd": 7.628580635727344,
+          "shortUsd": 0
+        },
+        {
+          "price": 938.0304795072116,
+          "longUsd": 0,
+          "shortUsd": 0
+        },
+        {
+          "price": 1025.961330829327,
+          "longUsd": 3835.6503436437088,
+          "shortUsd": 0
+        },
+        {
+          "price": 1113.8921821514423,
+          "longUsd": 0,
+          "shortUsd": 0
+        },
+        {
+          "price": 1201.8230334735576,
+          "longUsd": 784.2180893527709,
+          "shortUsd": 0
+        },
+        {
+          "price": 1289.753884795673,
+          "longUsd": 993.2411987717003,
+          "shortUsd": 0
+        },
+        {
+          "price": 1377.6847361177884,
+          "longUsd": 5954.870044248765,
+          "shortUsd": 0
+        },
+        {
+          "price": 1465.6155874399037,
+          "longUsd": 182873.86071578303,
+          "shortUsd": 0
+        },
+        {
+          "price": 1553.546438762019,
+          "longUsd": 43040.45194677367,
+          "shortUsd": 7274.614494229594
+        },
+        {
+          "price": 1641.4772900841344,
+          "longUsd": 547851.0955031405,
+          "shortUsd": 57127.38894870778
+        },
+        {
+          "price": 1729.4081414062498,
+          "longUsd": 15.257161271454688,
+          "shortUsd": 77809.99676829178
+        },
+        {
+          "price": 1817.3389927283654,
+          "longUsd": 0,
+          "shortUsd": 4589.35411045357
+        },
+        {
+          "price": 1905.2698440504807,
+          "longUsd": 456732.276957759,
+          "shortUsd": 262.4231738690207
+        },
+        {
+          "price": 1993.200695372596,
+          "longUsd": 17826.467229567657,
+          "shortUsd": 67.13150959440063
+        },
+        {
+          "price": 2081.1315466947117,
+          "longUsd": 54985.28350619555,
+          "shortUsd": 0
+        },
+        {
+          "price": 2169.062398016827,
+          "longUsd": 7242.57445555954,
+          "shortUsd": 0
+        },
+        {
+          "price": 2256.9932493389424,
+          "longUsd": 5732.115489685526,
+          "shortUsd": 0
         }
       ]
     },
     {
       "symbol": "HYPE",
-      "mark": 66.868,
-      "count": 128,
-      "total": 2108630.891639999,
+      "mark": 59.91295624917583,
+      "count": 120,
+      "total": 1066266.0893300823,
       "bins": [
         {
-          "price": 1.8446610725518162,
-          "longUsd": 281.51428,
+          "price": 1.9450757294645684,
+          "longUsd": 52.72340149927473,
           "shortUsd": 0
         },
         {
-          "price": 5.148945374425044,
+          "price": 5.411588120211887,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 8.453229676298273,
+          "price": 8.878100510959204,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 11.7575139781715,
+          "price": 12.344612901706522,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 15.061798280044728,
+          "price": 15.811125292453841,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 18.366082581917958,
+          "price": 19.27763768320116,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 21.670366883791186,
+          "price": 22.74415007394848,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 24.974651185664413,
+          "price": 26.210662464695798,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 28.278935487537645,
-          "longUsd": 585.7636799999999,
-          "shortUsd": 0
-        },
-        {
-          "price": 31.583219789410872,
-          "longUsd": 167.17,
-          "shortUsd": 0
-        },
-        {
-          "price": 34.8875040912841,
+          "price": 29.677174855443116,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 38.191788393157324,
-          "longUsd": 873.96476,
+          "price": 33.14368724619043,
+          "longUsd": 3319.7769057668324,
           "shortUsd": 0
         },
         {
-          "price": 41.496072695030556,
-          "longUsd": 817.1269599999999,
-          "shortUsd": 0
-        },
-        {
-          "price": 44.80035699690379,
-          "longUsd": 17750.77928,
-          "shortUsd": 0
-        },
-        {
-          "price": 48.10464129877701,
-          "longUsd": 2652.6535599999997,
-          "shortUsd": 0
-        },
-        {
-          "price": 51.40892560065024,
-          "longUsd": 2196.6137999999996,
-          "shortUsd": 0
-        },
-        {
-          "price": 54.71320990252347,
-          "longUsd": 105594.6022,
-          "shortUsd": 0
-        },
-        {
-          "price": 58.0174942043967,
-          "longUsd": 15185.722799999998,
-          "shortUsd": 0
-        },
-        {
-          "price": 61.32177850626992,
-          "longUsd": 83463.96892,
-          "shortUsd": 0
-        },
-        {
-          "price": 64.62606280814315,
-          "longUsd": 446528.45568,
-          "shortUsd": 5394.91024
-        },
-        {
-          "price": 67.93034711001638,
-          "longUsd": 73657.77672000001,
-          "shortUsd": 864346.46688
-        },
-        {
-          "price": 71.23463141188961,
-          "longUsd": 176430.54931999996,
-          "shortUsd": 40972.02963999999
-        },
-        {
-          "price": 74.53891571376283,
-          "longUsd": 26048.429399999997,
-          "shortUsd": 117828.10279999998
-        },
-        {
-          "price": 77.84320001563607,
-          "longUsd": 3877.006639999999,
-          "shortUsd": 5642.990519999999
-        },
-        {
-          "price": 81.1474843175093,
-          "longUsd": 9205.04888,
-          "shortUsd": 267.472
-        },
-        {
-          "price": 84.45176861938252,
+          "price": 36.61019963693775,
           "longUsd": 0,
-          "shortUsd": 108861.77268
+          "shortUsd": 0
+        },
+        {
+          "price": 40.07671202768507,
+          "longUsd": 74.29206574897803,
+          "shortUsd": 0
+        },
+        {
+          "price": 43.54322441843239,
+          "longUsd": 52606.57123458884,
+          "shortUsd": 0
+        },
+        {
+          "price": 47.00973680917971,
+          "longUsd": 15657.651986159612,
+          "shortUsd": 0
+        },
+        {
+          "price": 50.476249199927025,
+          "longUsd": 12783.028345324155,
+          "shortUsd": 0
+        },
+        {
+          "price": 53.942761590674344,
+          "longUsd": 11960.42345602297,
+          "shortUsd": 0
+        },
+        {
+          "price": 57.409273981421656,
+          "longUsd": 221809.7466256988,
+          "shortUsd": 0
+        },
+        {
+          "price": 60.875786372168974,
+          "longUsd": 39824.14201882716,
+          "shortUsd": 3044.177307020624
+        },
+        {
+          "price": 64.3422987629163,
+          "longUsd": 237816.0920172286,
+          "shortUsd": 3912.915172633673
+        },
+        {
+          "price": 67.80881115366361,
+          "longUsd": 81901.01119262337,
+          "shortUsd": 3596.5747636380247
+        },
+        {
+          "price": 71.27532354441094,
+          "longUsd": 159328.32194212076,
+          "shortUsd": 16.77562774976923
+        },
+        {
+          "price": 74.74183593515825,
+          "longUsd": 2039.4370307219451,
+          "shortUsd": 99198.4807913229
+        },
+        {
+          "price": 78.20834832590558,
+          "longUsd": 7491.516049396945,
+          "shortUsd": 7.788684312392858
+        },
+        {
+          "price": 81.67486071665289,
+          "longUsd": 8187.704601012369,
+          "shortUsd": 0
+        },
+        {
+          "price": 85.1413731074002,
+          "longUsd": 0,
+          "shortUsd": 96080.01141855332
+        },
+        {
+          "price": 88.60788549814752,
+          "longUsd": 5398.157358050742,
+          "shortUsd": 158.76933406031594
         }
       ]
     },
     {
-      "symbol": "CL",
-      "mark": 87.10974998704492,
-      "count": 46,
-      "total": 1401488.906518569,
+      "symbol": "GOOGL",
+      "mark": 288.475,
+      "count": 58,
+      "total": 532603.5748274998,
       "bins": [
         {
-          "price": 67.88753178359873,
-          "longUsd": 131.97127123037305,
+          "price": 155.55519703647704,
+          "longUsd": 1913.8296925,
           "shortUsd": 0
         },
         {
-          "price": 68.9720322551172,
+          "price": 162.62221110943108,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 70.05653272663567,
+          "price": 169.68922518238512,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 71.14103319815413,
-          "longUsd": 10113.441973495916,
-          "shortUsd": 0
-        },
-        {
-          "price": 72.2255336696726,
-          "longUsd": 2430.5362441385273,
-          "shortUsd": 0
-        },
-        {
-          "price": 73.31003414119107,
+          "price": 176.75623925533918,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 74.39453461270953,
-          "longUsd": 5160.468698982528,
-          "shortUsd": 0
-        },
-        {
-          "price": 75.479035084228,
+          "price": 183.82325332829322,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 76.56353555574647,
+          "price": 190.89026740124729,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 77.64803602726494,
-          "longUsd": 0.08710974998704492,
-          "shortUsd": 0
-        },
-        {
-          "price": 78.7325364987834,
-          "longUsd": 19856.05774129698,
-          "shortUsd": 0
-        },
-        {
-          "price": 79.81703697030187,
-          "longUsd": 91778.83258635052,
-          "shortUsd": 0
-        },
-        {
-          "price": 80.90153744182035,
-          "longUsd": 7443.528136392988,
-          "shortUsd": 0
-        },
-        {
-          "price": 81.9860379133388,
+          "price": 197.95728147420132,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 83.07053838485729,
-          "longUsd": 1566.1461950170806,
-          "shortUsd": 0
-        },
-        {
-          "price": 84.15503885637575,
-          "longUsd": 342122.2364278691,
-          "shortUsd": 49183.907037685305
-        },
-        {
-          "price": 85.23953932789422,
-          "longUsd": 0,
-          "shortUsd": 10871.209688633218
-        },
-        {
-          "price": 86.32403979941269,
-          "longUsd": 0,
-          "shortUsd": 61412.37374086667
-        },
-        {
-          "price": 87.40854027093116,
-          "longUsd": 88.76483523679876,
-          "shortUsd": 0
-        },
-        {
-          "price": 88.49304074244962,
-          "longUsd": 0,
-          "shortUsd": 2721.2214798452965
-        },
-        {
-          "price": 89.57754121396809,
-          "longUsd": 0,
-          "shortUsd": 303564.8477911034
-        },
-        {
-          "price": 90.66204168548656,
-          "longUsd": 0,
-          "shortUsd": 77.70189698844408
-        },
-        {
-          "price": 91.74654215700502,
-          "longUsd": 0,
-          "shortUsd": 100009.7457528764
-        },
-        {
-          "price": 92.83104262852349,
-          "longUsd": 87109.74998704492,
-          "shortUsd": 303866.5088553085
-        },
-        {
-          "price": 93.91554310004196,
+          "price": 205.02429554715536,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 95.00004357156044,
+          "price": 212.09130962010943,
           "longUsd": 0,
-          "shortUsd": 1979.569068455596
+          "shortUsd": 0
+        },
+        {
+          "price": 219.15832369306347,
+          "longUsd": 0,
+          "shortUsd": 0
+        },
+        {
+          "price": 226.2253377660175,
+          "longUsd": 18750.875,
+          "shortUsd": 0
+        },
+        {
+          "price": 233.29235183897157,
+          "longUsd": 6911.659067500001,
+          "shortUsd": 0
+        },
+        {
+          "price": 240.3593659119256,
+          "longUsd": 0,
+          "shortUsd": 0
+        },
+        {
+          "price": 247.42637998487965,
+          "longUsd": 0,
+          "shortUsd": 0
+        },
+        {
+          "price": 254.4933940578337,
+          "longUsd": 16165.215880000003,
+          "shortUsd": 0
+        },
+        {
+          "price": 261.5604081307878,
+          "longUsd": 1895.1365125000002,
+          "shortUsd": 0
+        },
+        {
+          "price": 268.6274222037418,
+          "longUsd": 5185.0208025,
+          "shortUsd": 0
+        },
+        {
+          "price": 275.69443627669585,
+          "longUsd": 20648.953957500005,
+          "shortUsd": 0
+        },
+        {
+          "price": 282.76145034964986,
+          "longUsd": 11281.536062500001,
+          "shortUsd": 72120.7981725
+        },
+        {
+          "price": 289.82846442260393,
+          "longUsd": 0,
+          "shortUsd": 136225.799215
+        },
+        {
+          "price": 296.895478495558,
+          "longUsd": 0,
+          "shortUsd": 45.34827000000001
+        },
+        {
+          "price": 303.96249256851206,
+          "longUsd": 0,
+          "shortUsd": 208602.73434
+        },
+        {
+          "price": 311.02950664146607,
+          "longUsd": 0,
+          "shortUsd": 18651.52421
+        },
+        {
+          "price": 318.09652071442014,
+          "longUsd": 0,
+          "shortUsd": 13603.644422500001
+        },
+        {
+          "price": 325.16353478737415,
+          "longUsd": 0,
+          "shortUsd": 0
+        },
+        {
+          "price": 332.2305488603282,
+          "longUsd": 0,
+          "shortUsd": 601.4992225000001
         }
       ]
     },
     {
-      "symbol": "BZ",
-      "mark": 95.70964149440182,
-      "count": 33,
-      "total": 1257150.4479628352,
+      "symbol": "XAG",
+      "mark": 46.3742413361658,
+      "count": 51,
+      "total": 436118.66902494413,
       "bins": [
         {
-          "price": 82.75746853846152,
-          "longUsd": 9651.073119370996,
+          "price": 24.253956658653845,
+          "longUsd": 20.40466618791295,
           "shortUsd": 0
         },
         {
-          "price": 83.5635096153846,
+          "price": 25.681069975961535,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 84.36955069230768,
-          "longUsd": 64699.71765021563,
-          "shortUsd": 0
-        },
-        {
-          "price": 85.17559176923076,
+          "price": 27.108183293269228,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 85.98163284615384,
+          "price": 28.53529661057692,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 86.78767392307691,
-          "longUsd": 504433.45427201904,
-          "shortUsd": 0
-        },
-        {
-          "price": 87.59371499999999,
-          "longUsd": 119.63705186800227,
-          "shortUsd": 0
-        },
-        {
-          "price": 88.39975607692307,
+          "price": 29.962409927884615,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 89.20579715384615,
-          "longUsd": 182.90112489580187,
-          "shortUsd": 0
-        },
-        {
-          "price": 90.01183823076923,
-          "longUsd": 53683.825043134464,
-          "shortUsd": 0
-        },
-        {
-          "price": 90.8178793076923,
-          "longUsd": 578.6604924751534,
-          "shortUsd": 3020.022027714355
-        },
-        {
-          "price": 91.62392038461537,
-          "longUsd": 9802.868610781119,
-          "shortUsd": 0
-        },
-        {
-          "price": 92.42996146153845,
+          "price": 31.389523245192304,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 93.23600253846153,
+          "price": 32.816636562499994,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 94.04204361538461,
-          "longUsd": 0,
-          "shortUsd": 95709.64149440182
-        },
-        {
-          "price": 94.84808469230768,
-          "longUsd": 86138.67734496164,
-          "shortUsd": 11549.473858412457
-        },
-        {
-          "price": 95.65412576923076,
-          "longUsd": 0,
-          "shortUsd": 377367.0371926553
-        },
-        {
-          "price": 96.46016684615384,
-          "longUsd": 0,
-          "shortUsd": 19892.004759271993
-        },
-        {
-          "price": 97.26620792307692,
+          "price": 34.24374987980769,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 98.072249,
+          "price": 35.67086319711538,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 98.87829007692307,
-          "longUsd": 2841.427836685801,
-          "shortUsd": 0
-        },
-        {
-          "price": 99.68433115384614,
-          "longUsd": 0,
-          "shortUsd": 781.5649324432852
-        },
-        {
-          "price": 100.49037223076922,
-          "longUsd": 0,
-          "shortUsd": 904.7432410465804
-        },
-        {
-          "price": 101.2964133076923,
+          "price": 37.097976514423074,
           "longUsd": 0,
           "shortUsd": 0
         },
         {
-          "price": 102.10245438461538,
+          "price": 38.52508983173077,
           "longUsd": 0,
-          "shortUsd": 10245.717121975715
+          "shortUsd": 0
         },
         {
-          "price": 102.90849546153845,
+          "price": 39.95220314903845,
+          "longUsd": 17333.76392663205,
+          "shortUsd": 0
+        },
+        {
+          "price": 41.379316466346154,
+          "longUsd": 35984.09256479786,
+          "shortUsd": 0
+        },
+        {
+          "price": 42.80642978365384,
+          "longUsd": 13794.48182785588,
+          "shortUsd": 0
+        },
+        {
+          "price": 44.23354310096153,
+          "longUsd": 11193.35063131034,
+          "shortUsd": 132166.58780807254
+        },
+        {
+          "price": 45.66065641826923,
           "longUsd": 0,
-          "shortUsd": 5548.00078850599
+          "shortUsd": 10110.97583852423
+        },
+        {
+          "price": 47.08776973557692,
+          "longUsd": 111.29817920679793,
+          "shortUsd": 76409.90996477369
+        },
+        {
+          "price": 48.51488305288461,
+          "longUsd": 2727.269132979911,
+          "shortUsd": 22625.52860550194
+        },
+        {
+          "price": 49.9419963701923,
+          "longUsd": 106049.54257237067,
+          "shortUsd": 0
+        },
+        {
+          "price": 51.3691096875,
+          "longUsd": 2318.7120668082903,
+          "shortUsd": 0
+        },
+        {
+          "price": 52.796223004807686,
+          "longUsd": 323.22846211307564,
+          "shortUsd": 524.0289270986736
+        },
+        {
+          "price": 54.22333632211538,
+          "longUsd": 0,
+          "shortUsd": 3552.2668863503004
+        },
+        {
+          "price": 55.65044963942307,
+          "longUsd": 0,
+          "shortUsd": 0
+        },
+        {
+          "price": 57.077562956730766,
+          "longUsd": 780.4784816876704,
+          "shortUsd": 0
+        },
+        {
+          "price": 58.50467627403846,
+          "longUsd": 0,
+          "shortUsd": 0
+        },
+        {
+          "price": 59.93178959134615,
+          "longUsd": 92.7484826723316,
+          "shortUsd": 0
         }
       ]
     }
@@ -3375,53 +3375,53 @@
       "accounts": [
         {
           "key": "w0",
-          "account": "0x7fd53c0945e8114785523fc54a2253159478a9d8",
-          "total": 4115533.1237450014
+          "account": "0x874ccd286e0590100a1b16bb846ce05650702218",
+          "total": 4697464.897170997
         },
         {
           "key": "w1",
-          "account": "0xd42a08d2f4cb730ff8485f744abed7368712c112",
-          "total": 3766017.305114797
+          "account": "0x123f1c8d9f49bba27083e3b1510bdb0a2cad4919",
+          "total": 4473712.016918592
         },
         {
           "key": "w2",
-          "account": "0xb57066e5f90dace64ada2ddb235ab72b946a6bc3",
-          "total": 3167564.1436240003
+          "account": "0xd42a08d2f4cb730ff8485f744abed7368712c112",
+          "total": 3862295.575499797
         },
         {
           "key": "w3",
-          "account": "0xf98f0e7dd8e5189cb05664c0b220b7789c749ef0",
-          "total": 2650245.100189001
+          "account": "0x44a40187b36d2797cf4b5ee9fb98c581abfd65d7",
+          "total": 3858370.0364333997
         },
         {
           "key": "w4",
-          "account": "0x72c5cd18a51d53db34072546a7a38a4f73600d92",
-          "total": 2349636.4250584994
+          "account": "0xb09ebae8079fd5ac70957588bde0e4648a3779cb",
+          "total": 3844749.5014300016
         },
         {
           "key": "w5",
-          "account": "0xec1ce11c555ff865795ba6577da4c1f4fd3db263",
-          "total": 2333461.7261057007
+          "account": "0x027b40b52f3093eb7f465b8b07694a8cebb36c40",
+          "total": 3213442.002594999
         },
         {
           "key": "w6",
-          "account": "0x468fb194f44259ec10c016eb8eeaccef1d35ffbe",
-          "total": 1842685.9806276984
+          "account": "0xe0f5ba4abfdeee1a1d904ad20d0879cf5e4a32ad",
+          "total": 2913377.1751659987
         },
         {
           "key": "w7",
-          "account": "0x6c538c89739e7d5e15846fafd338533a4dddca14",
-          "total": 1662815.4820054017
+          "account": "0x85da8d39752c87ffd0f8f6baa186009d6c0379de",
+          "total": 2568330.501952
         },
         {
           "key": "w8",
-          "account": "0xa59f36815668d0f9ca977b366e7cd1d23f509b54",
-          "total": 1567002.4298659991
+          "account": "0xf98f0e7dd8e5189cb05664c0b220b7789c749ef0",
+          "total": 2554425.7404089994
         },
         {
           "key": "w9",
-          "account": "0xb59cf25f8d5c1c7fdd873088146f0dda2adb654e",
-          "total": 1527942.3060161993
+          "account": "0x468fb194f44259ec10c016eb8eeaccef1d35ffbe",
+          "total": 1803591.6402681994
         }
       ],
       "data": []
@@ -3430,53 +3430,53 @@
       "accounts": [
         {
           "key": "w0",
-          "account": "0x7fd53c0945e8114785523fc54a2253159478a9d8",
-          "total": 54817.168011273876
+          "account": "0x92ca4551fbf9999617f5239c5ab0e043019bbf30",
+          "total": 19459.718689416404
         },
         {
           "key": "w1",
-          "account": "0xb57066e5f90dace64ada2ddb235ab72b946a6bc3",
-          "total": 41006.71929373997
+          "account": "0x0077f2a592dd51ef5fcc3a3678c277248264cccd",
+          "total": 16039.217893049448
         },
         {
           "key": "w2",
-          "account": "0xa5581d1d6cbe0304c4a911367c8088c137e1fcf9",
-          "total": 8095.592403183199
+          "account": "0x027b40b52f3093eb7f465b8b07694a8cebb36c40",
+          "total": 7905.84105688601
         },
         {
           "key": "w3",
-          "account": "0x6c538c89739e7d5e15846fafd338533a4dddca14",
-          "total": 6442.159911265197
+          "account": "0x080fc395599cd2322b66f6495c1f06d3f94f347f",
+          "total": 7815.056029905251
         },
         {
           "key": "w4",
-          "account": "0xb046a1fcf4b6a29899af0ab2b7eabc065fe9ac1d",
-          "total": 2529.2890495082634
+          "account": "0x6a1ef6f7185c6e2a068831bd96236ea26feefa3d",
+          "total": 3657.528971277762
         },
         {
           "key": "w5",
-          "account": "0x24292f0bd3b48aa41b52a663f58d817da4ba9ae9",
-          "total": 1694.8201097991523
+          "account": "0xdd7f0c848e34ed9020de690505ea837be974cbee",
+          "total": 2232.5229708378724
         },
         {
           "key": "w6",
-          "account": "0x32a21bfc4fcb0ac0bb72931d1027aca7af55fb76",
-          "total": 1177.1839243498423
+          "account": "0x0af6154893418847de5b707617b94c4423b98981",
+          "total": 1694.2998714040189
         },
         {
           "key": "w7",
-          "account": "0x04fb62160d0dcbeb0b52a0e644fc22d6cd2c58ab",
-          "total": 1105.0291602165223
+          "account": "0x85da8d39752c87ffd0f8f6baa186009d6c0379de",
+          "total": 1431.1668757720001
         },
         {
           "key": "w8",
-          "account": "0x5dd20e8b52a7a2acd4097af8639b6a3a043c364e",
-          "total": 1034.7358649824248
+          "account": "0x01a4c3cbdc016a58adfd5dffc359724322d2a2f3",
+          "total": 1377.3196537695903
         },
         {
           "key": "w9",
-          "account": "0x3980238bf0692326b8a38088a9a81cb8b44c98e2",
-          "total": 1019.9712714588707
+          "account": "0x5e305d72c031b2986d5a98b17cffdeb69e760035",
+          "total": 1303.1018084809714
         }
       ],
       "data": []
@@ -3485,53 +3485,53 @@
       "accounts": [
         {
           "key": "w0",
-          "account": "0xabbc45d1726e3231e6fbad61eb72aef71b035787",
-          "total": 6468395.105598423
+          "account": "0x123f1c8d9f49bba27083e3b1510bdb0a2cad4919",
+          "total": 2051200.3402241773
         },
         {
           "key": "w1",
-          "account": "0x36dc0d99dcaee443cebaa5fb8c11877d157c26df",
-          "total": 3118526.1869493676
+          "account": "0x0077f2a592dd51ef5fcc3a3678c277248264cccd",
+          "total": 2016695.10382389
         },
         {
           "key": "w2",
-          "account": "0x123f1c8d9f49bba27083e3b1510bdb0a2cad4919",
-          "total": 2675316.62961784
+          "account": "0x05e6ffff89d05b7ed820dfedb665e430252c8132",
+          "total": 1585876.5408806584
         },
         {
           "key": "w3",
-          "account": "0x0077f2a592dd51ef5fcc3a3678c277248264cccd",
-          "total": 2552050.0987695297
+          "account": "0x938a104179a2d23dec249a968ecd5b4f8b857cac",
+          "total": 1237007.4932544122
         },
         {
           "key": "w4",
-          "account": "0x05e6ffff89d05b7ed820dfedb665e430252c8132",
-          "total": 1558423.6743188158
+          "account": "0x7d1eb7c855bf2692b0d4cc1e49193a3845bc9199",
+          "total": 945125.413006
         },
         {
           "key": "w5",
-          "account": "0x080fc395599cd2322b66f6495c1f06d3f94f347f",
-          "total": 1518866.2084781008
+          "account": "0x668b3cb300b0890102fee88183adfe6ad3de5d8f",
+          "total": 783878.0541095
         },
         {
           "key": "w6",
-          "account": "0xb3b60225e0b7806793bc9379209d93979f686b77",
-          "total": 1436605.6712016056
+          "account": "0x9950e5c61fe8255163864cf32872dc1e85e76cdc",
+          "total": 672925.619505891
         },
         {
           "key": "w7",
-          "account": "0x718afabc6ef6a4497bc8f0eca0bdda4323fa558c",
-          "total": 1405661.332856074
+          "account": "0xd29d002b1126077670d716772fc49f3fd44ceecb",
+          "total": 580863.7864526913
         },
         {
           "key": "w8",
-          "account": "0x668b3cb300b0890102fee88183adfe6ad3de5d8f",
-          "total": 1379560.547116423
+          "account": "0xf75c80c791e161aff4aec2109a3aed6ec8dfecb5",
+          "total": 524715.175
         },
         {
           "key": "w9",
-          "account": "0x7fd53c0945e8114785523fc54a2253159478a9d8",
-          "total": 1285648.6683661467
+          "account": "0x640505b150cd27108cea5b60c1c6f178c209199d",
+          "total": 473752.56000000006
         }
       ],
       "data": []
